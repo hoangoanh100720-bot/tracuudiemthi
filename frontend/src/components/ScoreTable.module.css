@@ -1,0 +1,165 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* ------------------------------------------------------- Tiêu đề mỗi năm */
+
+.yearHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.yearTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 600;
+}
+
+.count {
+  font-size: var(--text-sm);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------- Ô trong bảng */
+
+.majorName {
+  display: block;
+  font-weight: 500;
+  color: var(--text);
+  /* Tên ngành dài (vd "Kỹ thuật điều khiển và tự động hoá") không được ép
+     xuống dòng quá sớm, nhưng cũng không được đẩy bảng rộng vô hạn. */
+  min-width: 14rem;
+  line-height: 1.4;
+}
+
+.majorMeta {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--text-xs);
+  color: var(--accent);
+}
+
+.majorCode {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--text-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.method {
+  color: var(--text-secondary);
+  min-width: 10rem;
+}
+
+/* --------------------------------------------------------------- Cột điểm */
+
+.scoreCell {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+  justify-content: flex-end;
+}
+
+/* Hậu tố thang điểm (vd "/150") — cố tình nhỏ và mờ hơn con số chính:
+   nó là NGỮ CẢNH, không phải dữ liệu. Nhưng bắt buộc phải có, nếu không
+   người đọc sẽ mặc định thang 30 và hiểu sai hoàn toàn. */
+.scale {
+  font-size: var(--text-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.note {
+  max-width: 18rem;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------- Nguồn */
+
+.source {
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.source a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.source a:hover { color: var(--accent); }
+
+/* ------------------------------------------------------- Các năm trước */
+
+.oldYear {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.oldYearSummary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color var(--dur) var(--ease-out);
+}
+
+.oldYearSummary::-webkit-details-marker { display: none; }
+
+.oldYearSummary:hover { background: var(--surface-hover); }
+
+/* Mũi tên chỉ hướng, xoay khi mở. Chỉ animate transform — không bao giờ
+   animate thuộc tính ảnh hưởng bố cục. */
+.oldYearSummary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform var(--dur) var(--ease-out);
+}
+
+.oldYear[open] .oldYearSummary::after {
+  transform: rotate(225deg) translate(-2px, -2px);
+}
+
+.oldYear[open] .oldYearSummary {
+  border-bottom: 1px solid var(--border);
+}
+
+.oldYearBody {
+  padding: var(--space-4) var(--space-5) var(--space-5);
+}
+
+/* Bảng bên trong <details> đã có khung riêng của .oldYear bao ngoài,
+   nên bỏ viền để không có hai lớp viền lồng nhau. */
+.oldYearBody :global(.table-wrap) {
+  border: none;
+  border-radius: 0;
+}
+
+/* Trên màn hình hẹp, bảng cuộn ngang trong khung của nó.
+   Thân trang KHÔNG BAO GIỜ được cuộn ngang — đây là lỗi bố cục
+   hay gặp nhất trên mobile. */
+@media (max-width: 640px) {
+  .majorName { min-width: 11rem; }
+  .method { min-width: 8rem; }
+  .note { max-width: 12rem; }
+}

@@ -1,0 +1,73 @@
+# =============================================================================
+# Khai báo mục tiêu crawl điểm chuẩn.
+#
+# THÊM TRƯỜNG MỚI = thêm một block ở đây. Chỉ khi layout thật sự lạ mới cần
+# viết parser riêng trong spiders/.
+#
+# Các parser dùng chung có sẵn:
+#   table_standard  — bảng HTML thông thường, mỗi dòng một ngành
+#   table_multiyear — bảng có nhiều cột năm cạnh nhau
+#   json_api        — trường có sẵn API trả JSON (hiếm nhưng có)
+#
+# ⚠️ Cập nhật `kiem_tra_lan_cuoi` mỗi khi xác nhận parser còn chạy đúng.
+# Trường nào quá 6 tháng chưa kiểm nên soi lại trước mùa cao điểm.
+# =============================================================================
+
+- ma_truong: BKA
+  ten: Đại học Bách khoa Hà Nội
+  url: https://ts.hust.edu.vn/diem-chuan
+  parser: table_standard
+  selector: "table.score-table"
+  # Ánh xạ cột: chỉ số cột trong bảng → trường dữ liệu.
+  # Đếm từ 0. Sai ánh xạ ở đây là nguyên nhân số 1 gây dữ liệu rác.
+  cot:
+    ma_nganh: 0
+    ten_nganh: 1
+    to_hop: 2
+    diem: 3
+  kiem_tra_lan_cuoi: 2026-07-20
+  phu_trach: data-team
+
+- ma_truong: QHI
+  ten: Đại học Quốc gia Hà Nội
+  url: https://tuyensinh.vnu.edu.vn/diem-chuan
+  parser: table_standard
+  selector: "div.content table"
+  cot:
+    ma_nganh: 0
+    ten_nganh: 1
+    to_hop: 2
+    diem: 3
+    chi_tieu: 4
+  kiem_tra_lan_cuoi: 2026-07-20
+  phu_trach: data-team
+
+- ma_truong: QSB
+  ten: Đại học Bách khoa - ĐHQG TP.HCM
+  url: https://hcmut.edu.vn/tuyen-sinh/diem-chuan
+  parser: table_standard
+  selector: "table"
+  cot:
+    ma_nganh: 0
+    ten_nganh: 1
+    to_hop: 2
+    diem: 3
+  # ⚠️ Site này khai charset sai trong header (khai UTF-8 nhưng thật ra khác).
+  # Không ép encoding thì tiếng Việt ra ký tự lạ.
+  encoding: utf-8
+  kiem_tra_lan_cuoi: 2026-07-18
+  phu_trach: data-team
+
+- ma_truong: NEU
+  ten: Đại học Kinh tế Quốc dân
+  url: https://tuyensinh.neu.edu.vn/diem-chuan
+  parser: table_multiyear
+  selector: "table.diem-chuan"
+  cot:
+    ma_nganh: 0
+    ten_nganh: 1
+  # Bảng nhiều năm: cột năm bắt đầu từ chỉ số này trở đi
+  cot_nam_bat_dau: 2
+  cac_nam: [2025, 2024, 2023]
+  kiem_tra_lan_cuoi: 2026-07-19
+  phu_trach: data-team

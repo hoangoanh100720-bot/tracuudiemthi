@@ -1,0 +1,16 @@
+[project]
+name = "tracuudiemthi-tools-shared"
+version = "0.1.0"
+description = "Thư viện dùng chung cho các crawler trong tools/"
+requires-python = ">=3.11"
+
+dependencies = [
+    "httpx>=0.28",
+    "pydantic-settings>=2.7",
+]
+
+# Cài ở chế độ editable để mọi crawler import được:
+#   pip install -e tools/shared
+[tool.setuptools]
+packages = ["shared"]
+package-dir = { shared = "." }

@@ -1,0 +1,21 @@
+[project]
+name = "crawl-diem-chuan"
+version = "0.1.0"
+description = "Crawler điểm chuẩn đại học — chạy mỗi giờ trong mùa 10–20/08"
+requires-python = ">=3.11"
+
+dependencies = [
+    "tracuudiemthi-tools-shared",
+    "pyyaml>=6.0",
+    # selectolax thay vì BeautifulSoup: nhanh hơn nhiều lần khi phải parse
+    # hàng trăm trang trong mùa cao điểm, và API css() đủ dùng cho bảng HTML.
+    "selectolax>=0.3.21",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+# Test dùng HTML snapshot trong tests/fixtures/, KHÔNG gọi mạng thật.
+# Khi trường đổi layout, test fail ngay thay vì âm thầm ghi dữ liệu rác.
+testpaths = ["tests"]

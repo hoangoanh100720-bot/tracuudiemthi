@@ -1,0 +1,43 @@
+# ===== Bí mật — KHÔNG BAO GIỜ commit =====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# ===== Node / Next.js =====
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# ===== Dữ liệu crawler =====
+# Snapshot HTML tải về khi chạy thật (fixtures dùng cho test thì VẪN commit)
+tools/*/output/
+tools/*/.cache/
+tools/*/logs/
+!tools/*/tests/fixtures/
+
+# ===== Hạ tầng =====
+postgres-data/
+redis-data/
+*.log
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,62 @@
+[project]
+name = "tracuudiemthi-backend"
+version = "0.1.0"
+description = "Backend cho nền tảng tra cứu điểm thi — Django (CMS) + FastAPI (API đọc)"
+requires-python = ">=3.11"
+
+dependencies = [
+    # --- Dùng chung ---
+    "psycopg[binary]>=3.2",
+    "python-dotenv>=1.0",
+
+    # --- Django: CMS, migration, ingest ---
+    # Cần >=4.2 để có db_comment — toàn bộ tài liệu database của dự án dựa vào
+    # tính năng này (comment nằm thật trong PostgreSQL, không chỉ trong code).
+    "django>=5.0",
+    "django-environ>=0.11",
+    "djangorestframework>=3.15",
+    "openpyxl>=3.1",          # Nhập điểm chuẩn từ file Excel
+    "redis>=5.2",
+    "celery>=5.4",            # Sinh sitemap, chạy job nền
+
+    # --- FastAPI: API đọc ---
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "sqlalchemy>=2.0",
+    "asyncpg>=0.30",          # Driver async, KHÔNG dùng cho Django
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.25",
+    "pytest-django>=4.9",
+    "httpx>=0.28",            # Test client cho FastAPI
+    "ruff>=0.8",
+    "mypy>=1.14",
+]
+
+[tool.setuptools]
+# Ba package cùng nằm trong backend/ nhưng độc lập nhau:
+#   shared — hằng số và tiện ích dùng chung
+#   api    — FastAPI, chỉ đọc
+#   admin  — Django, nguồn sự thật của schema
+packages = ["shared", "api"]
+
+[tool.ruff]
+line-length = 95
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = [
+    "E501",   # Độ dài dòng đã do formatter lo
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+testpaths = ["tests"]

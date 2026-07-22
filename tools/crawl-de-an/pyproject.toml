@@ -1,0 +1,19 @@
+[project]
+name = "crawl-de-an"
+version = "0.1.0"
+description = "Crawler đề án tuyển sinh — bóc tách PDF bằng Gemini, chạy tháng 3–4"
+requires-python = ">=3.11"
+
+# Dependency của project này NẶNG hơn hẳn các crawler khác (xử lý PDF).
+# Đây chính là lý do mỗi loại dữ liệu là một project riêng — không bắt
+# crawl-diem-chuan phải cài theo những thứ nó không dùng.
+dependencies = [
+    "tracuudiemthi-tools-shared",
+    "pyyaml>=6.0",
+    # pypdf chỉ để đếm trang và tách file quá lớn trước khi gửi cho Gemini.
+    # Việc bóc tách nội dung do Gemini làm — xem ocr.py để biết vì sao.
+    "pypdf>=5.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]

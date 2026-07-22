@@ -1,0 +1,30 @@
+# =============================================================================
+# Mục tiêu crawl đề án tuyển sinh.
+#
+# MÙA CHẠY: tháng 3–4, khi các trường công bố đề án cho năm tuyển sinh mới.
+#
+# Đề án thường là file PDF. Nhiều file là bản SCAN (không có lớp text), nên
+# được bóc tách bằng Gemini — xem ocr.py để biết vì sao không dùng thư viện
+# PDF thông thường.
+#
+# ⚠️ Kết quả OCR LUÔN cần người rà lại trước khi duyệt. Học phí sai sẽ khiến
+# thí sinh và phụ huynh ra quyết định sai.
+# =============================================================================
+
+- ma_truong: BKA
+  ten: Đại học Bách khoa Hà Nội
+  url_de_an: https://ts.hust.edu.vn/de-an-tuyen-sinh-2026.pdf
+  kiem_tra_lan_cuoi: 2026-04-10
+  phu_trach: data-team
+
+- ma_truong: QHI
+  ten: Đại học Quốc gia Hà Nội
+  url_de_an: https://tuyensinh.vnu.edu.vn/de-an-2026.pdf
+  kiem_tra_lan_cuoi: 2026-04-10
+  phu_trach: data-team
+
+- ma_truong: NEU
+  ten: Đại học Kinh tế Quốc dân
+  url_de_an: https://tuyensinh.neu.edu.vn/de-an-tuyen-sinh-2026.pdf
+  kiem_tra_lan_cuoi: 2026-04-12
+  phu_trach: data-team
