@@ -1,0 +1,30 @@
+/* =============================================================================
+   TRANG TÍNH ĐIỂM — phần giải thích dưới công cụ
+   ========================================================================== */
+
+.giaiThich {
+  padding-block: var(--space-10) var(--space-20);
+  border-top: 1px solid var(--border);
+}
+
+/* Công thức tách hẳn ra khỏi dòng chảy văn bản: đây là thứ người dùng quay lại
+   tìm, phải nhìn thấy ngay khi lướt qua chứ không lẫn trong đoạn văn. */
+.congThuc {
+  padding: var(--space-4) var(--space-5);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--bg-sunken);
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+  color: var(--text);
+  /* Công thức dài phải xuống dòng gọn ở điện thoại thay vì đẩy tràn ngang */
+  overflow-wrap: break-word;
+}
+
+.giaiThich ul {
+  padding-left: var(--space-5);
+  color: var(--text-secondary);
+}
+
+.giaiThich li + li { margin-top: var(--space-3); }

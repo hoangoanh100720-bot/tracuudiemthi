@@ -23,7 +23,68 @@ MON_THI = {
     "gdkt-pl": "Giáo dục kinh tế và pháp luật",
     "tin-hoc": "Tin học",
     "cong-nghe": "Công nghệ",
+    "cong-nghe-cong-nghiep": "Công nghệ công nghiệp",
+    "cong-nghe-nong-nghiep": "Công nghệ nông nghiệp",
     "tieng-anh": "Tiếng Anh",
+}
+
+# Ngoại ngữ ngoài tiếng Anh. Cần cho các tổ hợp D02–D06, D63–D65...
+# Thiếu nhóm này thì ~30 tổ hợp không nạp được vào subject_combos.
+NGOAI_NGU_KHAC = {
+    "tieng-nga": "Tiếng Nga",
+    "tieng-phap": "Tiếng Pháp",
+    "tieng-trung": "Tiếng Trung",
+    "tieng-duc": "Tiếng Đức",
+    "tieng-nhat": "Tiếng Nhật",
+    "tieng-han": "Tiếng Hàn",
+}
+
+# Bài thi tổ hợp của chương trình cũ (trước CT GDPT 2018). Vẫn xuất hiện trong
+# một số tổ hợp xét tuyển và trong dữ liệu điểm chuẩn các năm trước 2025.
+BAI_THI_TO_HOP = {
+    "khoa-hoc-tu-nhien": "Khoa học tự nhiên",
+    "khoa-hoc-xa-hoi": "Khoa học xã hội",
+}
+
+# Phần thi của các kỳ đánh giá năng lực/tư duy. KHÔNG phải môn THPT, nhưng vài
+# trường ghép thẳng vào tổ hợp xét tuyển nên vẫn cần mã để lưu được.
+PHAN_THI_DGNL = {
+    "tu-duy-dinh-luong": "Tư duy định lượng",
+    "tu-duy-dinh-tinh": "Tư duy định tính",
+    "tu-duy-khoa-hoc": "Tư duy khoa học / Giải quyết vấn đề",
+    "doc-hieu": "Đọc hiểu",
+}
+
+# Môn năng khiếu — do TỪNG TRƯỜNG tự tổ chức thi, không có trong kỳ thi THPT.
+#
+# ⚠️ Không quy đổi và không so sánh điểm năng khiếu giữa hai trường: cùng tên
+# "Năng khiếu 1" nhưng nội dung thi và thang điểm hoàn toàn khác nhau. Nhiều
+# trường còn nhân hệ số 2 cho môn năng khiếu.
+MON_NANG_KHIEU = {
+    "nk-ve-my-thuat": "Vẽ mỹ thuật / Hình hoạ",
+    "nk-ve-trang-tri": "Vẽ trang trí",
+    "nk-am-nhac": "Năng khiếu âm nhạc",
+    "nk-hat": "Hát",
+    "nk-ky-xuong-am": "Ký xướng âm",
+    "nk-doc-dien-cam": "Đọc diễn cảm",
+    "nk-bieu-dien": "Biểu diễn nghệ thuật",
+    "nk-san-khau-dien-anh": "Năng khiếu sân khấu - điện ảnh",
+    "nk-tdtt": "Năng khiếu thể dục thể thao",
+    "nk-bao-chi": "Năng khiếu báo chí",
+    "nk-mam-non": "Năng khiếu giáo dục mầm non",
+    # Trường chỉ ghi "Năng khiếu 1/2" trong đề án, không nói rõ thi gì.
+    "nk-chung": "Năng khiếu 1",
+    "nk-chung-2": "Năng khiếu 2",
+}
+
+# Toàn bộ mã môn hợp lệ có thể xuất hiện trong subject_combos.subjects.
+# Dùng để kiểm tra dữ liệu nạp vào — mã lạ nghĩa là nguồn hoặc parser sai.
+TAT_CA_MON = {
+    **MON_THI,
+    **NGOAI_NGU_KHAC,
+    **BAI_THI_TO_HOP,
+    **PHAN_THI_DGNL,
+    **MON_NANG_KHIEU,
 }
 
 # Kỳ thi tốt nghiệp THPT từ 2025 (Chương trình GDPT 2018): 4 môn.

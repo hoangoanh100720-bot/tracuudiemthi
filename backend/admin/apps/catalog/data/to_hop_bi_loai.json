@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "mo_ta": "Tổ hợp không bóc được tự động, cần đối chiếu đề án trường rồi thêm tay",
+    "sinh_boi": "tools/fetch-danh-muc/run.py",
+    "sinh_ngay": "2026-07-23",
+    "so_ban_ghi": 2
+  },
+  "data": [
+    {
+      "ly_do": "môn 'Lý/Hóa/Sinh/Tin' là nhiều lựa chọn, cần định nghĩa từ đề án trường",
+      "ma": "K01",
+      "mo_ta": "Toán, Văn, Lý/Hóa/Sinh/Tin"
+    },
+    {
+      "ly_do": "môn 'Khoa học/ Tiếng Anh' là nhiều lựa chọn, cần định nghĩa từ đề án trường",
+      "ma": "Q00",
+      "mo_ta": "Tư duy định lượng, Tư duy định tính, Khoa học/ Tiếng Anh"
+    }
+  ]
+}

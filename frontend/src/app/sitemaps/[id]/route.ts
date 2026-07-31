@@ -59,11 +59,13 @@ export async function GET(
   const urls: string[] = [];
 
   try {
-    let cursor: string | null = null;
+    let cursor: string | undefined;
     let vongLap = 0;
 
     do {
-      const kq = await layRouteParams(routeId, 5000);
+      // Truyền cursor sang lần gọi kế tiếp — thiếu tham số này thì vòng lặp
+      // luôn nhận lại đúng trang đầu và sitemap chỉ có 5000 URL đầu tiên.
+      const kq = await layRouteParams(routeId, 5000, cursor);
 
       for (const item of kq.items) {
         // ⭐ CHỐNG NỘI DUNG MỎNG — bỏ qua trang chưa đủ dữ liệu
@@ -79,7 +81,7 @@ export async function GET(
         );
       }
 
-      cursor = kq.next_cursor;
+      cursor = kq.next_cursor ?? undefined;
       vongLap++;
 
       // Chặn vòng lặp vô hạn nếu API trả cursor lỗi. 10 vòng × 5000 = 50.000 URL,

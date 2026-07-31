@@ -1,0 +1,39 @@
+.groupLink {
+  color: inherit;   /* Kế thừa màu accent của .eyebrow trong PageHeader */
+  text-decoration: none;
+}
+
+.groupLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.sectionTitle {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-5);
+}
+
+.year {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.schoolLink {
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.schoolLink:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.scale {
+  font-size: var(--text-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}

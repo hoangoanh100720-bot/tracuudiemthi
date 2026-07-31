@@ -1,0 +1,85 @@
+/* =============================================================================
+   Ô TÌM KIẾM
+   ========================================================================== */
+
+.form {
+  display: flex;
+  gap: var(--space-2);
+  max-width: 36rem;
+  margin-bottom: var(--space-10);
+}
+
+/* Bọc ngoài để đặt icon và nút xoá vào trong khung input.
+   Vòng focus vẽ trên khối BỌC chứ không trên input — nếu vẽ trên input thì icon
+   và nút xoá nằm ngoài vòng sáng, trông như bị bỏ rơi. */
+.field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;   /* thiếu dòng này input tràn khỏi flex ở màn hẹp */
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  transition: border-color var(--dur) var(--ease-out),
+              box-shadow var(--dur) var(--ease-out);
+}
+
+.field:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.icon {
+  display: flex;
+  flex-shrink: 0;
+  padding-left: var(--space-4);
+  color: var(--muted);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-3) var(--space-3);
+  background: transparent;
+  border: none;
+  font-size: var(--text-base);
+}
+
+/* Vòng focus đã do .field:focus-within lo — để nguyên outline ở đây sẽ ra hai
+   vòng lồng nhau. Đây là ngoại lệ hợp lệ của quy tắc "không bao giờ outline:none". */
+.input:focus { outline: none; }
+
+.input::placeholder { color: var(--muted); }
+
+/* Safari tự thêm nút xoá riêng cho input[type=search] — bỏ đi vì ta đã có nút
+   của mình, để cả hai sẽ có hai dấu X cạnh nhau. */
+.input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+
+.clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  /* 32×32 nhỏ hơn ngưỡng chạm 40px, nhưng đây là nút phụ nằm SÁT ô nhập —
+     làm to hơn sẽ chiếm mất chỗ gõ. Bù lại bằng margin để không dính viền. */
+  width: 32px;
+  height: 32px;
+  margin-right: var(--space-2);
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--bg-sunken);
+  color: var(--muted);
+  cursor: pointer;
+  transition: background-color var(--dur) var(--ease-out),
+              color var(--dur) var(--ease-out);
+}
+
+.clear:hover { background: var(--border); color: var(--text); }
+
+.submit { flex-shrink: 0; }
+
+@media (max-width: 520px) {
+  .form { flex-direction: column; }
+  .submit { width: 100%; }
+}

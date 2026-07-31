@@ -1,0 +1,17 @@
+[project]
+name = "fetch-danh-muc"
+version = "0.1.0"
+description = "Lấy danh mục nền (trường, ngành, tổ hợp) từ nguồn chính thức — chạy vài lần/năm"
+requires-python = ">=3.11"
+
+dependencies = [
+    "tracuudiemthi-tools-shared",
+    # selectolax thay vì BeautifulSoup, thống nhất với crawl-diem-chuan
+    "selectolax>=0.3.21",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

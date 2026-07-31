@@ -29,9 +29,22 @@ interface FetchOptions {
   tags?: string[];
 }
 
-async function goiApi<T>(path: string, opts: FetchOptions = {}): Promise<T> {
+/**
+ * Gọi API.
+ *
+ * `prefix` tách riêng vì backend có hai nhóm endpoint khác nhau:
+ *   /v1/*        — dữ liệu phục vụ render trang
+ *   /internal/*  — tiện ích SEO (cấp tham số sinh URL)
+ * Ghép chuỗi kiểu "/v1/../internal" tuy chạy được nhờ trình duyệt tự chuẩn hoá
+ * đường dẫn, nhưng rất dễ hỏng và khó đọc.
+ */
+async function goiApi<T>(
+  path: string,
+  opts: FetchOptions = {},
+  prefix: "/v1" | "/internal" = "/v1"
+): Promise<T> {
   const env = serverEnv();
-  const url = `${env.API_INTERNAL_URL}/v1${path}`;
+  const url = `${env.API_INTERNAL_URL}${prefix}${path}`;
 
   const res = await fetch(url, {
     headers: {
@@ -62,6 +75,36 @@ async function goiApi<T>(path: string, opts: FetchOptions = {}): Promise<T> {
 // Sinh lại sau mỗi lần đổi API:  npm run gen:api-types
 // =============================================================================
 
+/** Kênh liên hệ tuyển sinh chính thức của trường, nguồn: cổng Bộ GD&ĐT.
+ *
+ * Mọi trường đều có thể là chuỗi rỗng — nhiều trường không công bố đủ. Component
+ * hiển thị phải lọc bỏ kênh rỗng thay vì render nút chết. */
+export interface LienHeTruong {
+  email: string;
+  dien_thoai: string;
+  dia_chi: string;
+  zalo: string;
+  facebook: string;
+}
+
+/** Giá trị thay thế khi bản ghi thiếu khối `lien_he`.
+ *
+ * ⚠️ KHÔNG PHẢI PHÒNG XA THỪA. Cả Next (`revalidate`) và API (Redis) đều cache
+ * 24 giờ. Ngay sau khi thêm một trường mới vào DTO, các bản ghi đang nằm trong
+ * cache vẫn theo cấu trúc CŨ — đọc thẳng `truong.lien_he.email` sẽ ném
+ * TypeError và làm sập TOÀN BỘ trang trường suốt tới 24 giờ.
+ *
+ * Đây là lỗi chỉ lộ ra sau khi deploy, không bao giờ thấy lúc dev với cache
+ * sạch. Mọi khối lồng thêm vào DTO về sau đều cần một giá trị mặc định tương tự.
+ */
+const LIEN_HE_RONG: LienHeTruong = {
+  email: "",
+  dien_thoai: "",
+  dia_chi: "",
+  zalo: "",
+  facebook: "",
+};
+
 export interface Truong {
   id: number;
   ma: string;
@@ -75,6 +118,7 @@ export interface Truong {
   logo: string;
   nam_thanh_lap: number | null;
   mo_ta_md: string;
+  lien_he: LienHeTruong;
   cap_nhat_luc: string;
 }
 
@@ -126,22 +170,29 @@ export interface ToHop {
 // Hàm gọi API
 // =============================================================================
 
-export function layTruong(slug: string) {
-  return goiApi<Truong>(`/universities/${slug}`, {
+export async function layTruong(slug: string): Promise<Truong> {
+  const t = await goiApi<Truong>(`/universities/${slug}`, {
     revalidate: 86400,
     tags: [`truong:${slug}`],
   });
+  // Vá bản ghi còn theo cấu trúc cũ đang nằm trong cache — xem LIEN_HE_RONG.
+  return { ...t, lien_he: { ...LIEN_HE_RONG, ...t.lien_he } };
 }
 
-export function layDiemChuanTruong(slug: string, nam?: number) {
+export async function layDiemChuanTruong(
+  slug: string,
+  nam?: number
+): Promise<DiemChuanTheoTruong> {
   const qs = nam ? `?nam=${nam}` : "";
-  return goiApi<DiemChuanTheoTruong>(`/universities/${slug}/benchmarks${qs}`, {
+  const kq = await goiApi<DiemChuanTheoTruong>(`/universities/${slug}/benchmarks${qs}`, {
     // 1 giờ: mùa cao điểm (10–20/8) điểm chuẩn thay đổi liên tục.
     // Khi admin duyệt dữ liệu mới, Django gọi revalidate theo tag nên
     // không phải chờ hết chu kỳ này.
     revalidate: 3600,
     tags: [`diem-chuan:${slug}`],
   });
+  // Endpoint này cũng nhúng một `Truong` — vá luôn, xem LIEN_HE_RONG.
+  return { ...kq, truong: { ...kq.truong, lien_he: { ...LIEN_HE_RONG, ...kq.truong?.lien_he } } };
 }
 
 export function layDanhSachTruong(params: { tinh?: string; loai?: string } = {}) {
@@ -165,17 +216,175 @@ export function layDanhSachToHop() {
   return goiApi<{ items: ToHop[] }>("/combos", { revalidate: 86400 });
 }
 
+export interface NamCoDuLieu {
+  nam: number;
+  so_ban_ghi: number;
+  so_truong: number;
+}
+
+/** Các năm đã có điểm chuẩn — dùng cho hub /diem-chuan. */
+export function layCacNam() {
+  return goiApi<{ cac_nam: NamCoDuLieu[] }>("/benchmark-years", {
+    revalidate: 3600,
+    tags: ["cac-nam"],
+  });
+}
+
+export interface NhomNganh {
+  ten: string;
+  slug: string;
+  nganh: {
+    ma: string;
+    ten: string;
+    slug: string;
+    so_truong_dao_tao: number;
+  }[];
+}
+
+/** Toàn bộ ngành, đã gom theo nhóm — dùng cho hub /nganh-hoc. */
+export function layDanhSachNganh() {
+  return goiApi<{ nhom_nganh: NhomNganh[]; tong_nganh: number }>("/majors", {
+    revalidate: 86400,
+    tags: ["ds-nganh"],
+  });
+}
+
+export interface ChiTietToHop {
+  ma: string;
+  slug: string;
+  mon: string[];
+  nam: number | null;
+  nganh_xet_tuyen: {
+    truong: { ten: string; slug: string };
+    nganh: { ten: string; slug: string };
+    diem: number;
+    he_dao_tao: string;
+    nam: number;
+  }[];
+  so_dong: number;
+}
+
+export function layToHop(ma: string) {
+  return goiApi<ChiTietToHop>(`/combos/${ma}`, {
+    revalidate: 86400,
+    tags: [`to-hop:${ma}`],
+  });
+}
+
+export interface TruongDaoTaoNganh {
+  nganh: { ten: string; ma: string; slug: string };
+  items: {
+    truong: { ten: string; ten_ngan: string; slug: string; ma: string };
+    nam: number;
+    diem: number;
+    phuong_thuc: { ma: string; ten: string; thang_diem: number };
+    to_hop: string | null;
+    he_dao_tao: string;
+    nguon_url: string;
+  }[];
+  so_dong: number;
+}
+
+export function layTruongDaoTaoNganh(slug: string) {
+  return goiApi<TruongDaoTaoNganh>(`/majors/${slug}/universities`, {
+    revalidate: 3600,
+    tags: [`nganh-truong:${slug}`],
+  });
+}
+
+// =============================================================================
+// TÌM KIẾM
+// =============================================================================
+
+/** Một dòng kết quả. `loai_kq` cho biết đây là trường hay ngành. */
+export interface KetQuaTimKiem {
+  loai_kq: "truong" | "nganh";
+  ten: string;
+  ma: string;
+  slug: string;
+  duong_dan: string;
+  /** Chỉ có khi loai_kq === "truong" */
+  ten_ngan?: string;
+  tinh?: string;
+  cong_lap?: boolean;
+  /** Chỉ có khi loai_kq === "nganh" */
+  linh_vuc?: string;
+  so_truong_dao_tao?: number;
+}
+
+export interface KetQuaTimKiemTong {
+  q: string;
+  /** true ⇒ truy vấn quá ngắn để tìm; hiển thị lời nhắc, KHÔNG phải "không có kết quả" */
+  qua_ngan: boolean;
+  truong: KetQuaTimKiem[];
+  nganh: KetQuaTimKiem[];
+  tong: number;
+}
+
+/**
+ * Tìm trường và ngành theo từ khoá.
+ *
+ * `revalidate: 0` — trang kết quả tìm kiếm render động theo `?q=`, cache ở tầng
+ * Next là vô nghĩa (mỗi truy vấn một URL khác nhau, tỉ lệ trùng gần bằng không).
+ * Cache thật nằm ở Redis phía FastAPI, khoá theo slug đã chuẩn hoá nên
+ * "Bách Khoa" và "bach khoa" dùng chung một ô.
+ */
+export function timKiem(q: string, gioiHan = 20) {
+  const qs = new URLSearchParams({ q, gioi_han: String(gioiHan) });
+  return goiApi<KetQuaTimKiemTong>(`/search?${qs}`, { revalidate: 0 });
+}
+
+/** Một nguyện vọng gợi ý theo mức điểm. */
+export interface NguyenVongGoiY {
+  truong: { ten: string; ten_ngan: string; slug: string };
+  nganh: { ten: string; slug: string };
+  diem: number;
+  /** Điểm chuẩn trừ điểm thí sinh. Dương ⇒ còn thiếu, âm ⇒ đang dư. */
+  chenh_lech: number;
+  to_hop: string | null;
+  he_dao_tao: string;
+  nguon_url: string;
+}
+
+export interface KetQuaTheoDiem {
+  diem: number;
+  nam: number | null;
+  to_hop: string | null;
+  /** Điểm chuẩn cao hơn điểm thí sinh — đặt nguyện vọng 1, có cơ hội */
+  thu_suc: NguyenVongGoiY[];
+  /** Quanh mức điểm (−2 … 0) — nguyện vọng chính */
+  vua_suc: NguyenVongGoiY[];
+  /** Thấp hơn ≥ 2 điểm — gần như chắc chắn đỗ */
+  an_toan: NguyenVongGoiY[];
+  tong: number;
+}
+
+/**
+ * "Với X điểm thì đỗ được đâu" — câu hỏi thật sự trong đầu thí sinh.
+ *
+ * ⚠️ Backend chỉ đối chiếu phương thức thang 30 (thi tốt nghiệp THPT). Đừng
+ * hiển thị kết quả này kèm nhãn chung chung "điểm chuẩn" — phải nói rõ là điểm
+ * chuẩn theo phương thức thi THPT, nếu không người dùng sẽ so sai với học bạ.
+ */
+export function timTheoMucDiem(diem: number, toHop?: string, nam?: number) {
+  const qs = new URLSearchParams({ diem: String(diem) });
+  if (toHop) qs.set("to_hop", toHop);
+  if (nam) qs.set("nam", String(nam));
+  return goiApi<KetQuaTheoDiem>(`/search/by-score?${qs}`, { revalidate: 3600 });
+}
+
 /**
  * Cấp tham số để sinh URL — dùng trong generateStaticParams và sinh sitemap.
  * Xem tracuudiemthi_kientruc.md mục 8.4.
  */
-export function layRouteParams(routeId: string, limit = 1000) {
+export function layRouteParams(routeId: string, limit = 1000, cursor?: string) {
+  const qs = new URLSearchParams({ limit: String(limit) });
+  if (cursor) qs.set("cursor", cursor);
+
   return goiApi<{
     route_id: string;
     items: { params: Record<string, string>; lastmod: string; rows: number }[];
     next_cursor: string | null;
     total_estimate: number;
-  }>(`/../internal/seo/route-params/${routeId}?limit=${limit}`, {
-    revalidate: 3600,
-  });
+  }>(`/seo/route-params/${routeId}?${qs}`, { revalidate: 3600 }, "/internal");
 }

@@ -36,6 +36,61 @@ async def danh_sach_to_hop(db: AsyncSession = Depends(get_db)) -> dict:
     return await lay_hoac_tinh("ds-to-hop", tinh, ttl=86400)
 
 
+@router.get("/combos/{ma}")
+async def chi_tiet_to_hop(ma: str, db: AsyncSession = Depends(get_db)) -> dict:
+    """Chi tiết một tổ hợp: các môn và những ngành đang xét bằng tổ hợp đó."""
+
+    async def tinh() -> dict:
+        combo = (
+            await db.execute(
+                select(SubjectCombo).where(SubjectCombo.code == ma.upper())
+            )
+        ).scalar_one_or_none()
+        if combo is None:
+            raise HTTPException(404, f"Không tìm thấy tổ hợp {ma}")
+
+        # Lấy điểm chuẩn năm mới nhất của tổ hợp này, sắp giảm dần —
+        # người dùng vào trang tổ hợp chủ yếu để xem "khối này vào được đâu".
+        stmt = chi_lay_da_duyet(
+            select(BenchmarkScore)
+            .join(UniversityMajor)
+            .where(BenchmarkScore.combo_id == combo.id)
+        ).order_by(BenchmarkScore.year.desc(), BenchmarkScore.score.desc())
+
+        ds = (await db.execute(stmt)).scalars().unique().all()
+        nam_moi_nhat = ds[0].year if ds else None
+
+        items = [
+            {
+                "truong": {
+                    "ten": b.university_major.university.short_name
+                    or b.university_major.university.name,
+                    "slug": b.university_major.university.slug,
+                },
+                "nganh": {
+                    "ten": b.university_major.major.name,
+                    "slug": b.university_major.major.slug,
+                },
+                "diem": float(b.score),
+                "he_dao_tao": b.university_major.program_type,
+                "nam": b.year,
+            }
+            for b in ds
+            if b.year == nam_moi_nhat
+        ]
+
+        return {
+            "ma": combo.code,
+            "slug": combo.slug,
+            "mon": list(combo.subjects),
+            "nam": nam_moi_nhat,
+            "nganh_xet_tuyen": items,
+            "so_dong": len(items),
+        }
+
+    return await lay_hoac_tinh(f"to-hop:{ma.lower()}", tinh, ttl=86400)
+
+
 @router.get("/benchmarks/search")
 async def tim_theo_diem(
     diem: float = Query(..., ge=0, le=30, description="Điểm của thí sinh, thang 30"),

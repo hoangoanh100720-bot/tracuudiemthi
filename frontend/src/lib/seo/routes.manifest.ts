@@ -68,6 +68,11 @@ export const ROUTES: readonly RouteDef[] = [
     index: true, minRows: 20, priority: 0.8, phase: 0,
   },
   {
+    id: "truong-hub", pattern: "/dai-hoc", label: "Hub trường đại học",
+    estimate: "1", render: "isr", revalidate: D,
+    index: true, minRows: 0, priority: 0.9, phase: 0,
+  },
+  {
     id: "truong", pattern: "/dai-hoc/[slug]", label: "Hồ sơ trường",
     estimate: "~450", render: "isr", revalidate: D,
     index: true, minRows: 1, priority: 0.8, phase: 0,
@@ -87,6 +92,11 @@ export const ROUTES: readonly RouteDef[] = [
     id: "nganh", pattern: "/nganh-hoc/[slug]", label: "Chi tiết ngành",
     estimate: "~500", render: "isr", revalidate: D,
     index: true, minRows: 1, priority: 0.8, phase: 0,
+  },
+  {
+    id: "to-hop-hub", pattern: "/to-hop-mon", label: "Hub tổ hợp môn",
+    estimate: "1", render: "isr", revalidate: D,
+    index: true, minRows: 0, priority: 0.8, phase: 0,
   },
   {
     id: "to-hop", pattern: "/to-hop-mon/[ma]", label: "Tổ hợp môn",

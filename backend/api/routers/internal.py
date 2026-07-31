@@ -22,6 +22,7 @@ from __future__ import annotations
 import base64
 import json
 from collections.abc import Awaitable, Callable
+from datetime import UTC, datetime
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy import func, select
@@ -198,11 +199,85 @@ async def _route_truong_tinh(db: AsyncSession, sau_id: int, limit: int):
     return items, (rows[-1].id if rows else sau_id)
 
 
+async def _route_dc_nam(db: AsyncSession, sau_id: int, limit: int):
+    """Route "dc-nam": /diem-chuan/[nam]
+
+    Chỉ trả các năm THỰC SỰ có dữ liệu đã duyệt. Sinh sitemap theo dải năm cố
+    định (2016–2026) sẽ tạo ra hàng loạt URL rỗng — đúng thứ mà ngưỡng chống
+    nội dung mỏng sinh ra để ngăn.
+    """
+    # Route này không phân trang theo id: số năm luôn nhỏ (dưới 20).
+    if sau_id > 0:
+        return [], sau_id
+
+    stmt = (
+        select(
+            BenchmarkScore.year,
+            func.count(BenchmarkScore.id).label("so_dong"),
+            func.max(BenchmarkScore.updated_at).label("cap_nhat"),
+        )
+        .where(BenchmarkScore.verified_at.isnot(None))
+        .group_by(BenchmarkScore.year)
+        .order_by(BenchmarkScore.year.desc())
+    )
+    rows = (await db.execute(stmt)).all()
+    items = [
+        {
+            "params": {"nam": str(r.year)},
+            "lastmod": r.cap_nhat.isoformat(),
+            "rows": r.so_dong,
+        }
+        for r in rows
+    ]
+    # Trả sau_id = 1 để lần gọi sau biết đã hết, không lặp vô hạn.
+    return items, 1
+
+
+def _tao_route_hub(path_params: dict[str, str] | None = None):
+    """Sinh query builder cho trang HUB — chỉ một URL, không có tham số.
+
+    Dùng cho các trang hub (/, /diem-chuan, /nganh-hoc, /dai-hoc, /to-hop-mon).
+    `rows` đặt là 1 để luôn vượt ngưỡng minRows=0 của hub và được vào sitemap.
+
+    lastmod lấy thời điểm cập nhật dữ liệu gần nhất trong toàn hệ thống — hub
+    thay đổi nội dung mỗi khi có dữ liệu mới, nên đó là mốc đúng.
+    """
+
+    async def builder(db: AsyncSession, sau_id: int, limit: int):
+        if sau_id > 0:
+            return [], sau_id
+
+        cap_nhat = (
+            await db.execute(select(func.max(University.updated_at)))
+        ).scalar()
+
+        return (
+            [
+                {
+                    "params": path_params or {},
+                    "lastmod": (cap_nhat or datetime.now(UTC)).isoformat(),
+                    "rows": 1,
+                }
+            ],
+            1,
+        )
+
+    return builder
+
+
 QueryBuilder = Callable[[AsyncSession, int, int], Awaitable[tuple[list[dict], int]]]
 
 # Ánh xạ route_id (khớp routes.manifest.ts) → hàm sinh tham số.
 # THÊM ROUTE MỚI: thêm một dòng ở đây.
 _BANG_QUERY: dict[str, QueryBuilder] = {
+    # --- Trang hub: chỉ một URL, không tham số ---
+    "home": _tao_route_hub(),
+    "dc-hub": _tao_route_hub(),
+    "nganh-hub": _tao_route_hub(),
+    "truong-hub": _tao_route_hub(),
+    "to-hop-hub": _tao_route_hub(),
+    # --- Trang có tham số ---
+    "dc-nam": _route_dc_nam,
     "truong": _route_truong,
     "truong-dc": _route_truong,      # cùng tập slug, khác pattern
     "nganh": _route_nganh,

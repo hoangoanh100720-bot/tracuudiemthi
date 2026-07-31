@@ -6,6 +6,7 @@ from datetime import datetime
 from decimal import Decimal
 
 from sqlalchemy import BigInteger, ForeignKey, Numeric, SmallInteger, String
+from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from api.core.db import Base
@@ -95,6 +96,9 @@ class ScoreConversion(Base):
         BigInteger, ForeignKey("admission_methods.id")
     )
     # [{"a": 90, "b": 100, "c": 27, "d": 30}, ...] — nội suy tuyến tính từng khoảng
-    ranges: Mapped[list[dict]]
+    #
+    # Phải khai báo JSONB tường minh: SQLAlchemy không tự suy được kiểu Core từ
+    # annotation `list[dict]` (khác với str/int/datetime vốn có sẵn ánh xạ).
+    ranges: Mapped[list[dict]] = mapped_column(JSONB)
     source_url: Mapped[str] = mapped_column(String(500))
     verified_at: Mapped[datetime | None]

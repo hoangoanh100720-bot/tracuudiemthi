@@ -14,10 +14,64 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from api.core.db import get_db
 from api.core.deps import xac_thuc_noi_bo
 from api.models.admissions import BenchmarkScore, chi_lay_da_duyet
-from api.models.catalog import Major, University, UniversityMajor
+from api.models.catalog import Major, MajorField, University, UniversityMajor
 from api.services.cache import lay_hoac_tinh
 
 router = APIRouter(dependencies=[Depends(xac_thuc_noi_bo)])
+
+
+@router.get("/majors")
+async def danh_sach_nganh(db: AsyncSession = Depends(get_db)) -> dict:
+    """Toàn bộ ngành, gom theo nhóm ngành.
+
+    Phục vụ trang hub /nganh-hoc. Gom nhóm ngay ở API thay vì để frontend tự gom:
+    cấu trúc nhóm là quyết định nghiệp vụ, không phải chuyện hiển thị.
+    """
+
+    async def tinh() -> dict:
+        # Chọn CỘT tường minh thay vì cả entity Major.
+        # Quan hệ Major.field khai lazy="joined" nên nếu select(Major) thì
+        # SQLAlchemy tự thêm các cột của major_fields vào SELECT — và Postgres
+        # từ chối vì chúng không nằm trong GROUP BY.
+        stmt = (
+            select(
+                Major.code,
+                Major.name,
+                Major.slug,
+                MajorField.name.label("nhom_ten"),
+                MajorField.slug.label("nhom_slug"),
+                func.count(func.distinct(UniversityMajor.university_id)).label("so_truong"),
+            )
+            .join(MajorField, MajorField.id == Major.field_id)
+            .outerjoin(UniversityMajor, UniversityMajor.major_id == Major.id)
+            .group_by(Major.id, MajorField.id)
+            .order_by(MajorField.name, Major.name)
+        )
+        rows = (await db.execute(stmt)).all()
+
+        nhom: dict[str, dict] = {}
+        for r in rows:
+            if r.nhom_slug not in nhom:
+                nhom[r.nhom_slug] = {
+                    "ten": r.nhom_ten,
+                    "slug": r.nhom_slug,
+                    "nganh": [],
+                }
+            nhom[r.nhom_slug]["nganh"].append(
+                {
+                    "ma": r.code,
+                    "ten": r.name,
+                    "slug": r.slug,
+                    "so_truong_dao_tao": r.so_truong,
+                }
+            )
+
+        return {
+            "nhom_nganh": list(nhom.values()),
+            "tong_nganh": len(rows),
+        }
+
+    return await lay_hoac_tinh("ds-nganh", tinh, ttl=86400)
 
 
 @router.get("/majors/{slug}")

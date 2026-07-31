@@ -55,6 +55,12 @@ class University(Base):
     logo: Mapped[str] = mapped_column(String(255), default="")
     founded_year: Mapped[int | None] = mapped_column(SmallInteger, nullable=True)
     description_md: Mapped[str] = mapped_column(Text, default="")
+    # --- Kênh liên hệ tuyển sinh, lấy từ cổng tuyển sinh Bộ GD&ĐT ---
+    email: Mapped[str] = mapped_column(String(254), default="")
+    phone: Mapped[str] = mapped_column(String(50), default="")
+    address: Mapped[str] = mapped_column(String(300), default="")
+    zalo_oa: Mapped[str] = mapped_column(String(100), default="")
+    facebook: Mapped[str] = mapped_column(String(200), default="")
     # ⭐ Dùng làm lastmod trong sitemap — không bao giờ thay bằng now()
     updated_at: Mapped[datetime]
 

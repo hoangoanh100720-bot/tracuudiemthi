@@ -1,0 +1,2331 @@
+{
+  "_meta": {
+    "mo_ta": "Tổ hợp môn xét tuyển. Danh sách đối chiếu độ phủ — định nghĩa chính thức của từng tổ hợp lấy lại từ đề án tuyển sinh của trường.",
+    "sinh_boi": "tools/fetch-danh-muc/run.py",
+    "sinh_ngay": "2026-07-23",
+    "so_ban_ghi": 232
+  },
+  "data": [
+    {
+      "ma": "A00",
+      "mo_ta": "Toán, Vật lí, Hóa học",
+      "mon": [
+        "toan",
+        "vat-li",
+        "hoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A01",
+      "mo_ta": "Toán, Vật lí, Tiếng Anh",
+      "mon": [
+        "toan",
+        "vat-li",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A02",
+      "mo_ta": "Toán, Vật lí, Sinh học",
+      "mon": [
+        "toan",
+        "vat-li",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A03",
+      "mo_ta": "Toán, Vật lí, Lịch sử",
+      "mon": [
+        "toan",
+        "vat-li",
+        "lich-su"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A04",
+      "mo_ta": "Toán, Vật lí, Địa lí",
+      "mon": [
+        "toan",
+        "vat-li",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A05",
+      "mo_ta": "Toán, Hóa học, Lịch sử",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "lich-su"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A06",
+      "mo_ta": "Toán, Hóa học, Địa lí",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "A07",
+      "mo_ta": "Toán, Lịch sử, Địa lí",
+      "mon": [
+        "toan",
+        "lich-su",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "B00",
+      "mo_ta": "Toán, Hóa học, Sinh học",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "B01",
+      "mo_ta": "Toán, Lịch sử, Sinh học",
+      "mon": [
+        "toan",
+        "lich-su",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "B02",
+      "mo_ta": "Toán, Sinh học, Địa lí",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "B03",
+      "mo_ta": "Toán, Ngữ văn, Sinh học",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "B08",
+      "mo_ta": "Toán, Sinh học, Tiếng Anh",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C00",
+      "mo_ta": "Ngữ văn, Lịch sử, Địa lí",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C01",
+      "mo_ta": "Toán, Ngữ Văn, Vật lí",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "vat-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C02",
+      "mo_ta": "Toán, Ngữ Văn, Hóa học",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "hoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C03",
+      "mo_ta": "Ngữ văn, Toán, Lịch sử",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "lich-su"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C04",
+      "mo_ta": "Ngữ văn, Toán, Địa lí",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C05",
+      "mo_ta": "Ngữ văn, Vật lí, Hóa học",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "hoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C06",
+      "mo_ta": "Ngữ Văn, Vật lí, Sinh học",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C07",
+      "mo_ta": "Ngữ văn, Lịch sử, Vật lí",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "vat-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C08",
+      "mo_ta": "Ngữ văn, Hóa học, Sinh học",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C09",
+      "mo_ta": "Ngữ văn, Địa lí, Vật lí",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "vat-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C10",
+      "mo_ta": "Ngữ văn, Lịch sử, Hóa học",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "hoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C11",
+      "mo_ta": "Ngữ văn, Địa lí, Hóa học",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "hoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C12",
+      "mo_ta": "Ngữ văn, Lịch sử, Sinh học",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "sinh-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "C13",
+      "mo_ta": "Ngữ văn, Sinh học, Địa lí",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "dia-li"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D01",
+      "mo_ta": "Toán, Ngữ Văn, Tiếng Anh",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D02",
+      "mo_ta": "Ngữ văn, Toán, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D03",
+      "mo_ta": "Ngữ văn, Toán, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D04",
+      "mo_ta": "Ngữ văn, Toán, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D05",
+      "mo_ta": "Ngữ văn, Toán, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D06",
+      "mo_ta": "Ngữ văn, Toán, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D07",
+      "mo_ta": "Toán, Hóa học, Tiếng Anh",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D08",
+      "mo_ta": "Toán, Sinh học, Tiếng Anh",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D09",
+      "mo_ta": "Toán, Lịch sử, Tiếng Anh",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D10",
+      "mo_ta": "Toán, Địa lí, Tiếng Anh",
+      "mon": [
+        "toan",
+        "dia-li",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D11",
+      "mo_ta": "Ngữ văn, Vật lí, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D12",
+      "mo_ta": "Ngữ văn, Hóa học, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D13",
+      "mo_ta": "Ngữ văn, Sinh học, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D14",
+      "mo_ta": "Ngữ văn, Lịch sử, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D15",
+      "mo_ta": "Ngữ văn, Địa lí, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D16",
+      "mo_ta": "Toán, Địa lí, Tiếng Đức",
+      "mon": [
+        "toan",
+        "dia-li",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D18",
+      "mo_ta": "Toán, Địa lí, Tiếng Nhật",
+      "mon": [
+        "toan",
+        "dia-li",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D19",
+      "mo_ta": "Toán, Địa lí, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "dia-li",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D20",
+      "mo_ta": "Toán, Địa lí, Tiếng Trung",
+      "mon": [
+        "toan",
+        "dia-li",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D21",
+      "mo_ta": "Toán, Hóa học, Tiếng Đức",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D22",
+      "mo_ta": "Toán, Hóa học, Tiếng Nga",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D23",
+      "mo_ta": "Toán, Hóa học, Tiếng Nhật",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D24",
+      "mo_ta": "Toán, Hóa học, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D25",
+      "mo_ta": "Toán, Hóa học, Tiếng Trung",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D26",
+      "mo_ta": "Toán, Vật lí, Tiếng Đức",
+      "mon": [
+        "toan",
+        "vat-li",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D27",
+      "mo_ta": "Toán, Vật lí, Tiếng Nga",
+      "mon": [
+        "toan",
+        "vat-li",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D28",
+      "mo_ta": "Toán, Vật lí, Tiếng Nhật",
+      "mon": [
+        "toan",
+        "vat-li",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D29",
+      "mo_ta": "Toán, Vật lí, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "vat-li",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D30",
+      "mo_ta": "Toán, Vật lí, Tiếng Trung",
+      "mon": [
+        "toan",
+        "vat-li",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D31",
+      "mo_ta": "Toán, Sinh học, Tiếng Đức",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D32",
+      "mo_ta": "Toán, Sinh học, Tiếng Nga",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D33",
+      "mo_ta": "Toán, Sinh học, Tiếng Nhật",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D34",
+      "mo_ta": "Toán, Sinh học, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D35",
+      "mo_ta": "Toán, Sinh học, Tiếng Trung",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D36",
+      "mo_ta": "Toán, Lịch sử, Tiếng Đức",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D37",
+      "mo_ta": "Toán, Lịch sử, Tiếng Nga",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D38",
+      "mo_ta": "Toán, Lịch sử, Tiếng Nhật",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D39",
+      "mo_ta": "Toán, Lịch sử, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D40",
+      "mo_ta": "Toán, Lịch sử, Tiếng Trung",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D41",
+      "mo_ta": "Ngữ văn, Địa lí, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D42",
+      "mo_ta": "Ngữ văn, Địa lí, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D43",
+      "mo_ta": "Ngữ văn, Địa lí, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D44",
+      "mo_ta": "Ngữ văn, Địa lí, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D45",
+      "mo_ta": "Ngữ văn, Địa lí, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D46",
+      "mo_ta": "Ngữ văn, Hóa học, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D47",
+      "mo_ta": "Ngữ văn, Hóa học, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D48",
+      "mo_ta": "Ngữ văn, Hóa học, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D49",
+      "mo_ta": "Ngữ văn, Hóa học, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D50",
+      "mo_ta": "Ngữ văn, Hóa học, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D51",
+      "mo_ta": "Ngữ văn, Vật lí, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D52",
+      "mo_ta": "Ngữ văn, Vật lí, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D53",
+      "mo_ta": "Ngữ văn, Vật lí, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D54",
+      "mo_ta": "Ngữ văn, Vật lí, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D55",
+      "mo_ta": "Ngữ văn, Vật lí, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D56",
+      "mo_ta": "Ngữ văn, Sinh học, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D57",
+      "mo_ta": "Ngữ văn, Sinh học, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D58",
+      "mo_ta": "Ngữ văn, Sinh học, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D59",
+      "mo_ta": "Ngữ văn, Sinh học, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D60",
+      "mo_ta": "Ngữ văn, Sinh học, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D61",
+      "mo_ta": "Ngữ văn, Lịch sử, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D62",
+      "mo_ta": "Ngữ văn, Lịch sử, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D63",
+      "mo_ta": "Ngữ văn, Lịch sử, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D64",
+      "mo_ta": "Ngữ văn, Lịch sử, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D65",
+      "mo_ta": "Ngữ văn, Lịch sử, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D68",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D70",
+      "mo_ta": "Ngữ Văn, GDKTPL, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D71",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D73",
+      "mo_ta": "Ngữ văn, Khoa học tự nhiên, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "khoa-hoc-tu-nhien",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "D96",
+      "mo_ta": "Toán, Khoa học xã hội, Tiếng Anh",
+      "mon": [
+        "toan",
+        "khoa-hoc-xa-hoi",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H00",
+      "mo_ta": "Ngữ văn, Năng khiếu vẽ Nghệ thuật 1, Năng khiếu vẽ Nghệ thuật 2",
+      "mon": [
+        "ngu-van",
+        "nk-ve-my-thuat",
+        "nk-ve-trang-tri"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H01",
+      "mo_ta": "Toán, Ngữ văn, Vẽ Mỹ thuật",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H02",
+      "mo_ta": "Toán, Vẽ Hình họa mỹ thuật, Vẽ trang trí màu",
+      "mon": [
+        "toan",
+        "nk-ve-my-thuat",
+        "nk-ve-trang-tri"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H04",
+      "mo_ta": "Toán, Tiếng Anh, Vẽ Năng khiếu",
+      "mon": [
+        "toan",
+        "tieng-anh",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H06",
+      "mo_ta": "Ngữ văn, Tiếng Anh,Vẽ mỹ thuật",
+      "mon": [
+        "ngu-van",
+        "tieng-anh",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H07",
+      "mo_ta": "Toán, Hình họa, Trang trí",
+      "mon": [
+        "toan",
+        "nk-ve-my-thuat",
+        "nk-ve-trang-tri"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H08",
+      "mo_ta": "Ngữ văn, Lịch sử, Vẽ mỹ thuật",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "H09",
+      "mo_ta": "Ngữ Văn, Địa, Năng khiếu",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "K00",
+      "mo_ta": "Toán, Đọc hiểu, Tư duy Khoa học Giải quyết vấn đề",
+      "mon": [
+        "toan",
+        "doc-hieu",
+        "tu-duy-khoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M00",
+      "mo_ta": "Ngữ văn, Toán, Đọc diễn cảm, Hát",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "nk-doc-dien-cam",
+        "nk-hat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M01",
+      "mo_ta": "Ngữ văn, Lịch sử, Năng khiếu",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M02",
+      "mo_ta": "Toán, Năng khiếu 1, Năng khiếu 2",
+      "mon": [
+        "toan",
+        "nk-chung",
+        "nk-chung-2"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M03",
+      "mo_ta": "Văn, Năng khiếu 1, Năng khiếu 2",
+      "mon": [
+        "ngu-van",
+        "nk-chung",
+        "nk-chung-2"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M04",
+      "mo_ta": "Toán, Đọc kể diễn cảm, Hát - Múa",
+      "mon": [
+        "toan",
+        "nk-doc-dien-cam",
+        "nk-hat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M05",
+      "mo_ta": "Ngữ văn, Khoa học xã hội, Năng khiếu",
+      "mon": [
+        "ngu-van",
+        "khoa-hoc-xa-hoi",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M06",
+      "mo_ta": "Ngữ Văn, Toán, Năng khiếu Giáo dục mầm non",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "nk-mam-non"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M07",
+      "mo_ta": "Ngữ Văn, Địa lý, Năng khiếu đọc diễn cảm và Hát",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "nk-doc-dien-cam"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M08",
+      "mo_ta": "Ngữ Văn, Năng Khiếu 1, Năng Khiếu 2",
+      "mon": [
+        "ngu-van",
+        "nk-chung",
+        "nk-chung-2"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M09",
+      "mo_ta": "Toán, NK Mầm non 1( kể chuyện, đọc, diễn cảm), NK Mầm non 2 (Hát)",
+      "mon": [
+        "toan",
+        "nk-mam-non",
+        "nk-hat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M10",
+      "mo_ta": "Toán, Tiếng Anh, NK1",
+      "mon": [
+        "toan",
+        "tieng-anh",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M11",
+      "mo_ta": "Ngữ Văn, năng kiếu báo chí, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "nk-bao-chi",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M13",
+      "mo_ta": "Toán, Sinh học, Năng khiếu",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "M14",
+      "mo_ta": "Ngữ văn, Năng khiếu báo chí, Toán",
+      "mon": [
+        "ngu-van",
+        "nk-bao-chi",
+        "toan"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "N00",
+      "mo_ta": "Ngữ văn, Năng khiếu Âm nhạc 1, Năng khiếu Âm nhạc 2",
+      "mon": [
+        "ngu-van",
+        "nk-am-nhac",
+        "nk-ky-xuong-am"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "N01",
+      "mo_ta": "Ngữ văn, xướng âm, biểu diễn nghệ thuật",
+      "mon": [
+        "ngu-van",
+        "nk-ky-xuong-am",
+        "nk-bieu-dien"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "N02",
+      "mo_ta": "Ngữ văn, Ký xướng âm, Hát hoặc biểu diễn nhạc cụ",
+      "mon": [
+        "ngu-van",
+        "nk-ky-xuong-am",
+        "nk-hat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "N03",
+      "mo_ta": "Ngữ văn, Tiếng Anh, Năng khiếu âm nhạc",
+      "mon": [
+        "ngu-van",
+        "tieng-anh",
+        "nk-am-nhac"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "N04",
+      "mo_ta": "Ngữ Văn, Năng khiếu thuyết trình, Năng khiếu",
+      "mon": [
+        "ngu-van",
+        "nk-bao-chi",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "N05",
+      "mo_ta": "Ngữ Văn, Xây dựng kịch bản sự kiện, Năng khiếu",
+      "mon": [
+        "ngu-van",
+        "nk-san-khau-dien-anh",
+        "nk-chung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "R00",
+      "mo_ta": "Ngữ văn, Lịch sử, Năng khiếu báo chí",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "nk-bao-chi"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "R01",
+      "mo_ta": "Ngữ văn, Địa lý, Năng khiếu nghệ thuật",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "nk-bieu-dien"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "R02",
+      "mo_ta": "Ngữ văn, Toán, Năng khiếu nghệ thuật",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "nk-bieu-dien"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "R03",
+      "mo_ta": "Ngữ văn, tiếng Anh, Năng khiếu nghệ thuật",
+      "mon": [
+        "ngu-van",
+        "tieng-anh",
+        "nk-bieu-dien"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "R04",
+      "mo_ta": "Ngữ văn, Biểu diễn nghệ thuật, Năng khiếu văn hóa nghệ thuật",
+      "mon": [
+        "ngu-van",
+        "nk-bieu-dien",
+        "nk-bieu-dien"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "S00",
+      "mo_ta": "Ngữ văn, Năng khiếu SKĐA 1, Năng khiếu SKĐA 2",
+      "mon": [
+        "ngu-van",
+        "nk-san-khau-dien-anh",
+        "nk-san-khau-dien-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T00",
+      "mo_ta": "Toán, Sinh học, Năng khiếu TDTT",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T01",
+      "mo_ta": "Toán, Ngữ văn, Năng khiếu TDTT",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T02",
+      "mo_ta": "Ngữ văn, Sinh, Năng khiếu TDTT",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T03",
+      "mo_ta": "Ngữ văn, Địa, Năng khiếu TDTT",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T04",
+      "mo_ta": "Toán, Lý, Năng khiếu TDTT",
+      "mon": [
+        "toan",
+        "vat-li",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T05",
+      "mo_ta": "Ngữ văn, GDKTPL, Năng khiếu thể dục thể thao",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T06",
+      "mo_ta": "Toán, Địa lý, Năng khiếu Thể dục thể thao",
+      "mon": [
+        "toan",
+        "dia-li",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T07",
+      "mo_ta": "Ngữ văn, Địa lý, Năng khiếu Thể dục Thể thao",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T08",
+      "mo_ta": "Toán, GDKTPL, Năng khiếu Thể dục thể thao",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T09",
+      "mo_ta": "Ngữ văn, Lịch sử, năng khiếu thể dục thể thao",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "T10",
+      "mo_ta": "Toán, Vật lý, Năng khiếu Thể dục Thể thao",
+      "mon": [
+        "toan",
+        "vat-li",
+        "nk-tdtt"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V00",
+      "mo_ta": "Toán, Vật lí, Vẽ Hình họa mỹ thuật",
+      "mon": [
+        "toan",
+        "vat-li",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V01",
+      "mo_ta": "Toán, Ngữ văn, Vẽ Hình họa mỹ thuật",
+      "mon": [
+        "toan",
+        "ngu-van",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V02",
+      "mo_ta": "Toán, Tiếng Anh, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "tieng-anh",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V03",
+      "mo_ta": "Vẽ mỹ thuật, Toán, Hóa",
+      "mon": [
+        "nk-ve-my-thuat",
+        "toan",
+        "hoa-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V05",
+      "mo_ta": "Văn, Vật lí, Vẽ mỹ thuật",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V06",
+      "mo_ta": "Toán, Địa lí, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "dia-li",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V07",
+      "mo_ta": "Toán, tiếng Đức, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "tieng-duc",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V08",
+      "mo_ta": "Toán, tiếng Nga, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "tieng-nga",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V09",
+      "mo_ta": "Toán, tiếng Nhật, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "tieng-nhat",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V10",
+      "mo_ta": "Toán, tiếng Pháp, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "tieng-phap",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "V11",
+      "mo_ta": "Toán, Tiếng Trung, Vẽ mỹ thuật",
+      "mon": [
+        "toan",
+        "tieng-trung",
+        "nk-ve-my-thuat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X01",
+      "mo_ta": "Ngữ văn, Toán, GDKTPL",
+      "mon": [
+        "ngu-van",
+        "toan",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X05",
+      "mo_ta": "Toán, Vật lí, GDKTPL",
+      "mon": [
+        "toan",
+        "vat-li",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X08",
+      "mo_ta": "Toán, Vật lí, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "vat-li",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X09",
+      "mo_ta": "Toán, Hóa học, GDKTPL",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X12",
+      "mo_ta": "Toán, Hóa học, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "hoa-hoc",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X13",
+      "mo_ta": "Toán, Sinh học, GDKTPL",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X14",
+      "mo_ta": "Toán, Sinh học, Tin học",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X15",
+      "mo_ta": "Toán, Sinh học, Công nghệ công nghiệp",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X16",
+      "mo_ta": "Toán, Sinh học, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "sinh-hoc",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X17",
+      "mo_ta": "Toán, Lịch sử, GDKTPL",
+      "mon": [
+        "toan",
+        "lich-su",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X18",
+      "mo_ta": "Toán, Lịch sử, Tin học",
+      "mon": [
+        "toan",
+        "lich-su",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X19",
+      "mo_ta": "Toán, Lịch sử, Công nghệ công nghiệp",
+      "mon": [
+        "toan",
+        "lich-su",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X20",
+      "mo_ta": "Toán, Lịch sử, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "lich-su",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X21",
+      "mo_ta": "Toán, Địa lí, GDKTPL",
+      "mon": [
+        "toan",
+        "dia-li",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X22",
+      "mo_ta": "Toán, Địa lí, Tin học",
+      "mon": [
+        "toan",
+        "dia-li",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X23",
+      "mo_ta": "Toán, Địa lí, Công nghệ công nghiệp",
+      "mon": [
+        "toan",
+        "dia-li",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X24",
+      "mo_ta": "Toán, Địa lí, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "dia-li",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X25",
+      "mo_ta": "Toán, Tiếng Anh, GDKTPL",
+      "mon": [
+        "toan",
+        "tieng-anh",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X29",
+      "mo_ta": "Toán, GDKTPL, Tiếng Nga",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X30",
+      "mo_ta": "Toán, Tin học, Tiếng Nga",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X31",
+      "mo_ta": "Toán, Công nghệ công nghiệp, Tiếng Nga",
+      "mon": [
+        "toan",
+        "cong-nghe-cong-nghiep",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X32",
+      "mo_ta": "Toán, Công nghệ nông nghiệp, Tiếng Nga",
+      "mon": [
+        "toan",
+        "cong-nghe-nong-nghiep",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X33",
+      "mo_ta": "Toán, GDKTPL, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X34",
+      "mo_ta": "Toán, Tin học, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X35",
+      "mo_ta": "Toán, Công nghệ công nghiệp, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "cong-nghe-cong-nghiep",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X36",
+      "mo_ta": "Toán, Công nghệ nông nghiệp, Tiếng Pháp",
+      "mon": [
+        "toan",
+        "cong-nghe-nong-nghiep",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X38",
+      "mo_ta": "Toán, Tin học, Tiếng Trung",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X39",
+      "mo_ta": "Toán, Công nghệ công nghiệp, Tiếng Trung",
+      "mon": [
+        "toan",
+        "cong-nghe-cong-nghiep",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X40",
+      "mo_ta": "Toán, Công nghệ nông nghiệp, Tiếng Trung",
+      "mon": [
+        "toan",
+        "cong-nghe-nong-nghiep",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X41",
+      "mo_ta": "Toán, GDKTPL, Tiếng Đức",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X42",
+      "mo_ta": "Toán, Tin học, Tiếng Đức",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X45",
+      "mo_ta": "Toán, GDKTPL, Tiếng Nhật",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X46",
+      "mo_ta": "Toán, Tiếng Nhật, Tin học",
+      "mon": [
+        "toan",
+        "tieng-nhat",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X49",
+      "mo_ta": "Toán, GDKTPL, Tiếng Hàn",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "tieng-han"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X50",
+      "mo_ta": "Toán, Tin học, Tiếng Hàn",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "tieng-han"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X53",
+      "mo_ta": "Toán, GDKTPL, Tin học",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X54",
+      "mo_ta": "Toán, GDKTPL, Công nghệ công nghiệp",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X55",
+      "mo_ta": "Toán, GDKTPL, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "gdkt-pl",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X56",
+      "mo_ta": "Toán, Tin học, Công nghệ công nghiệp",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X57",
+      "mo_ta": "Toán, Tin học, Công nghệ nông nghiệp",
+      "mon": [
+        "toan",
+        "tin-hoc",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X58",
+      "mo_ta": "Ngữ văn, Vật lí, GDKTPL",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X59",
+      "mo_ta": "Ngữ văn, Vật lí, Tin học",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X60",
+      "mo_ta": "Ngữ văn, Vật lí, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X61",
+      "mo_ta": "Ngữ văn, Vật lí, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "vat-li",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X62",
+      "mo_ta": "Ngữ văn, Hóa học, GDKTPL",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X63",
+      "mo_ta": "Ngữ văn, Hóa học, Tin học",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X64",
+      "mo_ta": "Ngữ văn, Hóa học, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X65",
+      "mo_ta": "Ngữ văn, Hóa học, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "hoa-hoc",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X66",
+      "mo_ta": "Ngữ văn, Sinh học, GDKT&PL",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X67",
+      "mo_ta": "Ngữ văn, Sinh học, Tin học",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X68",
+      "mo_ta": "Ngữ văn, Sinh học, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X69",
+      "mo_ta": "Ngữ văn, Sinh học, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "sinh-hoc",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X70",
+      "mo_ta": "Ngữ văn, Lịch sử, GDKTPL",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X72",
+      "mo_ta": "Ngữ văn, Lịch sử, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X73",
+      "mo_ta": "Ngữ văn, Lịch sử, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "lich-su",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X74",
+      "mo_ta": "Ngữ văn, Địa lí, GDKTPL",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "gdkt-pl"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X75",
+      "mo_ta": "Ngữ văn, Địa lí, Tin học",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X76",
+      "mo_ta": "Ngữ văn, Địa lí, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X77",
+      "mo_ta": "Ngữ văn, Địa lí, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "dia-li",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X78",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Anh",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-anh"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X80",
+      "mo_ta": "Ngữ văn, Tiếng Anh, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "tieng-anh",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X81",
+      "mo_ta": "Ngữ văn, Tiếng Anh, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "tieng-anh",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X82",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X83",
+      "mo_ta": "Ngữ văn, Tin học, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X84",
+      "mo_ta": "Ngữ văn, Công nghệ công nghiệp, Tiếng Nga",
+      "mon": [
+        "ngu-van",
+        "cong-nghe-cong-nghiep",
+        "tieng-nga"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X86",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X87",
+      "mo_ta": "Ngữ văn, Tin học, Tiếng Pháp",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "tieng-phap"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X90",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Trung",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-trung"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X94",
+      "mo_ta": "Ngữ Văn, GDKTPL, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X95",
+      "mo_ta": "Ngữ văn, Tin học, Tiếng Đức",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "tieng-duc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X98",
+      "mo_ta": "Văn, GDKTPL, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "X99",
+      "mo_ta": "Ngữ văn, Tin học, Tiếng Nhật",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "tieng-nhat"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y03",
+      "mo_ta": "Ngữ văn, GDKTPL, Tiếng Hàn",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tieng-han"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y04",
+      "mo_ta": "Ngữ văn, Tin học, Tiếng Hàn",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "tieng-han"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y07",
+      "mo_ta": "Ngữ văn, GDKTPL, Tin học",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "tin-hoc"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y08",
+      "mo_ta": "Ngữ văn, GDKTPL, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y09",
+      "mo_ta": "Ngữ văn, GDKTPL, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "gdkt-pl",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y10",
+      "mo_ta": "Ngữ văn, Tin học, Công nghệ công nghiệp",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "cong-nghe-cong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    },
+    {
+      "ma": "Y11",
+      "mo_ta": "Ngữ văn, Tin học, Công nghệ nông nghiệp",
+      "mon": [
+        "ngu-van",
+        "tin-hoc",
+        "cong-nghe-nong-nghiep"
+      ],
+      "nguon_url": "https://diemthi.tuyensinh247.com/to-hop-mon.html"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+/* =============================================================================
+   TRANG LỖI
+   ========================================================================== */
+
+.wrap {
+  max-width: 34rem;
+  margin-inline: auto;
+  padding-block: var(--space-20);
+}
+
+/* Icon cảnh báo dùng màu ngữ nghĩa --amber (cần chú ý) chứ không phải --danger.
+   Đỏ báo "mất dữ liệu / không cứu được"; lỗi này thường chỉ là tạm thời, dùng
+   đỏ sẽ làm người dùng lo hơn mức cần thiết. */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.title {
+  margin-bottom: var(--space-3);
+}
+
+.lead {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-8);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.digest {
+  margin-top: var(--space-8);
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.digest code {
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+  /* Mã lỗi là chuỗi băm — cần font đơn cách để không nhầm 0 với O, 1 với l */
+  font-family: ui-monospace, "Cascadia Code", "Consolas", monospace;
+  font-size: 0.95em;
+  /* Chuỗi dài phải ngắt được, nếu không sẽ đẩy tràn bố cục ở màn hẹp */
+  word-break: break-all;
+}

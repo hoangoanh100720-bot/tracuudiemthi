@@ -23,18 +23,22 @@ _DAC_BIET = {
     "đ": "d",
 }
 
-# Các loại gạch ngang và nháy hay gặp khi copy từ Word/PDF của các trường.
-# Không xử lý sẽ ra slug lỗi kiểu "dien-–-dien-tu".
+# Các loại gạch ngang và nháy "thông minh" hay gặp khi copy từ Word/PDF của các
+# trường. Không xử lý sẽ ra slug lỗi kiểu "dien-–-dien-tu".
+#
+# Dùng escape Unicode thay vì ký tự trực tiếp: các ký tự này trông gần giống
+# nhau trong editor (– và — và -) nên viết thẳng rất dễ nhầm và cực khó soi khi
+# review code.
 _DAU_CAU_LA = str.maketrans(
     {
-        "–": "-",  # en dash
-        "—": "-",  # em dash
-        "‐": "-",  # hyphen
-        "‑": "-",  # non-breaking hyphen
-        "'": "",
-        "'": "",
-        """: "",
-        """: "",
+        "–": "-",  # – en dash
+        "—": "-",  # — em dash
+        "‐": "-",  # ‐ hyphen
+        "‑": "-",  # ‑ non-breaking hyphen
+        "‘": "",   # ' nháy đơn trái
+        "’": "",   # ' nháy đơn phải
+        "“": "",   # " nháy kép trái
+        "”": "",   # " nháy kép phải
     }
 )
 

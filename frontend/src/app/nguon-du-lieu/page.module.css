@@ -1,0 +1,141 @@
+/* =============================================================================
+   TRANG NGUỒN DỮ LIỆU
+   Archetype: trang nội dung dạng đọc. Khác hẳn trang bảng — ở đây khoảng thở và
+   độ dài dòng chữ quan trọng hơn mật độ.
+   ========================================================================== */
+
+.h2 {
+  margin-bottom: var(--space-6);
+}
+
+/* --------------------------------------------------------------- Nguyên tắc */
+
+.nguyenTac {
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--accent-border);
+  background: linear-gradient(150deg, var(--accent-soft) 0%, var(--surface) 60%);
+}
+
+.nguyenTacTitle {
+  margin-bottom: var(--space-3);
+  color: var(--accent);
+}
+
+.nguyenTacText {
+  max-width: 58ch;   /* giữ dòng trong ngưỡng 60–75 ký tự để đọc trôi */
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ----------------------------------------------------------------- Quy trình */
+
+.buoc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  list-style: none;
+  padding: 0;
+  counter-reset: buoc;
+}
+
+.buocItem {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+}
+
+/* Số thứ tự trong vòng tròn. aria-hidden ở JSX vì <ol> đã truyền thứ tự cho
+   trình đọc màn hình — đọc lại số nữa là thừa. */
+.buocSo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.buocTen {
+  margin-bottom: var(--space-2);
+  font-family: var(--font-sans);
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+.buocMoTa {
+  max-width: 62ch;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------- Nguồn */
+
+.nguon {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+  list-style: none;
+  padding: 0;
+}
+
+@media (min-width: 800px) {
+  .nguon { grid-template-columns: repeat(3, 1fr); }
+}
+
+.nguonItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.nguonTen {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.nguonMoTa {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------- Giới hạn */
+
+.gioiHan ul {
+  padding-left: var(--space-5);
+  color: var(--text-secondary);
+}
+
+.gioiHan li + li { margin-top: var(--space-4); }
+
+.gioiHan strong { color: var(--text); }
+
+/* --------------------------------------------------------------- Báo lỗi */
+
+.baoLoi {
+  margin-block: var(--space-8) var(--space-20);
+  padding: var(--space-8);
+  border-radius: var(--radius-lg);
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+}
+
+.baoLoiTitle { margin-bottom: var(--space-3); }
+
+.baoLoiText {
+  max-width: 56ch;
+  margin-bottom: var(--space-5);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}

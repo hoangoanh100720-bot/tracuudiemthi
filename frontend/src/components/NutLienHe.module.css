@@ -1,0 +1,317 @@
+/* =============================================================================
+   NÚT LIÊN HỆ NỔI
+   =============================================================================
+
+   QUYẾT ĐỊNH THIẾT KẾ
+
+   • Nút hình viên thuốc, KHÔNG phải tròn thuần.
+     Một vòng tròn chỉ có icon buộc người dùng đoán nó làm gì. Kèm chữ "Tư vấn"
+     thì mục đích rõ ngay — quan trọng với đối tượng phụ huynh lớn tuổi. Trên
+     màn hình hẹp chữ ẩn đi và nút trở về hình tròn, vì ở đó không gian mới thực
+     sự khan hiếm.
+
+   • Neo bằng `inset-inline-end` chứ không phải `right`.
+     Cùng kết quả trên giao diện tiếng Việt nhưng đúng ngữ nghĩa và không phải
+     sửa nếu sau này có bản RTL.
+
+   • Cộng `env(safe-area-inset-*)`.
+     Thiếu phần này thì trên iPhone có thanh gesture, nút nằm đè lên vạch home
+     và gần như không bấm được.
+
+   • Bảng liên hệ dùng `--shadow-lg`.
+     Đây đúng là thứ NỔI LÊN trên nội dung — một trong số ít trường hợp mà hệ
+     thiết kế của dự án cho phép dùng bóng thay vì viền.
+   ========================================================================== */
+
+.boc {
+  position: fixed;
+  inset-inline-end: calc(var(--space-5) + env(safe-area-inset-right, 0px));
+  inset-block-end: calc(var(--space-5) + env(safe-area-inset-bottom, 0px));
+  /* Trên header dính (z 50) nhưng dưới modal toàn trang, nếu sau này có. */
+  z-index: 80;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-3);
+}
+
+/* -----------------------------------------------------------------------------
+   NÚT MỞ
+   -------------------------------------------------------------------------- */
+
+.nut {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border: 1px solid var(--accent-hover);
+  border-radius: var(--radius-full);
+  background: var(--accent);
+  color: var(--accent-fg);
+  font-family: inherit;
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow-lg);
+  transition:
+    background var(--dur) var(--ease-out),
+    transform var(--dur) var(--ease-out);
+}
+
+.nut:hover {
+  background: var(--accent-hover);
+  /* Chỉ transform — không đụng tới thuộc tính gây reflow. */
+  transform: translateY(-2px);
+}
+
+.nut:active {
+  transform: translateY(0);
+}
+
+.nut:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.nutIcon {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+.nutIcon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.nutChu {
+  white-space: nowrap;
+}
+
+/* -----------------------------------------------------------------------------
+   BẢNG KÊNH LIÊN HỆ
+   -------------------------------------------------------------------------- */
+
+.bang {
+  width: min(320px, calc(100vw - var(--space-8)));
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+  animation: hienLen 160ms var(--ease-out);
+}
+
+@keyframes hienLen {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bangDau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.bangTieuDe {
+  font-size: var(--text-lg);
+  color: var(--text);
+}
+
+.nutDong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  transition:
+    background var(--dur) var(--ease-out),
+    color var(--dur) var(--ease-out);
+}
+
+.nutDong svg {
+  width: 18px;
+  height: 18px;
+}
+
+.nutDong:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.nutDong:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* -----------------------------------------------------------------------------
+   NHÓM KÊNH
+   -------------------------------------------------------------------------- */
+
+.nhomNhan {
+  margin: var(--space-4) 0 var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Nhóm đầu tiên không cần khoảng cách trên — đã có margin của .bangDau. */
+.nhomNhan:first-of-type {
+  margin-top: 0;
+}
+
+.dsKenh {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kenh {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    background var(--dur) var(--ease-out),
+    border-color var(--dur) var(--ease-out);
+}
+
+.kenh:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.kenh:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.kenhIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: var(--radius-full);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.kenhIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.kenhChu {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.kenhChu strong {
+  overflow: hidden;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  /* Email trường dài hơn bảng — cắt bằng ellipsis thay vì để tràn hoặc xuống
+     dòng, giữ mỗi mục đúng một chiều cao. */
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.kenhPhu {
+  font-size: var(--text-xs);
+  color: var(--muted);
+}
+
+.ghiChu {
+  margin: var(--space-4) 0 0;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* -----------------------------------------------------------------------------
+   MÀN HÌNH HẸP — nút thu về hình tròn, bảng bám mép
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 560px) {
+  .boc {
+    inset-inline-end: calc(var(--space-4) + env(safe-area-inset-right, 0px));
+    inset-block-end: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
+  }
+
+  .nut {
+    /* 52px: trên ngưỡng vùng chạm 44px của WCAG, đủ rộng cho ngón tay. */
+    width: 52px;
+    height: 52px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .nutChu {
+    /* Ẩn bằng clip thay vì display:none — trình đọc màn hình vẫn đọc được,
+       nên nút không mất nhãn với người dùng khiếm thị. */
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .bang {
+    width: calc(100vw - var(--space-8));
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   GIẢM CHUYỂN ĐỘNG
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .nut,
+  .kenh,
+  .nutDong {
+    transition: none;
+  }
+
+  .nut:hover {
+    transform: none;
+  }
+
+  .bang {
+    animation: none;
+  }
+}

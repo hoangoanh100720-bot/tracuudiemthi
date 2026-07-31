@@ -157,6 +157,35 @@ class University(models.Model):
         blank=True,
         db_comment="Website chính thức. Crawler dùng làm gốc để dò trang điểm chuẩn.",
     )
+    email = models.EmailField(
+        blank=True,
+        db_comment="Email tuyển sinh chính thức, lấy từ cổng tuyển sinh Bộ GD&ĐT. "
+                   "Hiển thị cho thí sinh liên hệ hỏi hồ sơ.",
+    )
+    phone = models.CharField(
+        max_length=50,
+        blank=True,
+        db_comment="Điện thoại tuyển sinh chính thức. Lưu NGUYÊN VĂN như trường "
+                   "công bố (có dấu cách, dấu chấm) — chuẩn hoá lại dễ làm sai "
+                   "mã vùng. Frontend tự bỏ ký tự thừa khi tạo link tel:.",
+    )
+    address = models.CharField(
+        max_length=300,
+        blank=True,
+        db_comment="Địa chỉ trụ sở chính. Dùng cho schema.org PostalAddress — "
+                   "yếu tố giúp Google hiển thị knowledge panel cho trường.",
+    )
+    zalo_oa = models.CharField(
+        max_length=100,
+        blank=True,
+        db_comment="ID hoặc link Zalo Official Account của trường. Rỗng thì "
+                   "frontend chỉ hiện các kênh liên hệ khác.",
+    )
+    facebook = models.URLField(
+        blank=True,
+        db_comment="Trang Facebook chính thức. Nhiều trường trả lời tuyển sinh "
+                   "qua Messenger nhanh hơn hẳn email.",
+    )
     logo = models.CharField(
         max_length=255,
         blank=True,

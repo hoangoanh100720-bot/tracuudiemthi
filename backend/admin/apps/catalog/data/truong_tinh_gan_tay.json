@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "mo_ta": "Tỉnh gán tay cho trường mà Wikipedia không phủ và tên trường không suy ra được. Đọc bởi tools/fetch-danh-muc, ưu tiên CAO NHẤT — ghi đè mọi nguồn tự động.",
+    "huong_dan": "Thêm dòng \"MÃ\": \"Tên tỉnh\" rồi chạy lại: cd tools/fetch-danh-muc && python run.py --truong --dung-cache",
+    "canh_bao": "Chỉ điền khi đã kiểm chứng trụ sở chính. Sai tỉnh sinh ra URL sai, và đổi URL sau khi Google đã index là mất thứ hạng trang đó."
+  },
+  "data": {
+    "ANH": "Hà Nội",
+    "ANS": "TP.HCM",
+    "AUV": "Đà Nẵng",
+    "BUV": "Hưng Yên",
+    "CSH": "Hà Nội",
+    "CSS": "TP.HCM",
+    "DDT": "Đà Nẵng",
+    "DLS": "TP.HCM",
+    "DNV": "Hà Nội",
+    "DPD": "Hà Nội",
+    "FUV": "TP.HCM",
+    "HAH": "Hà Nội",
+    "HCC": "Hà Nội",
+    "KHA": "Hà Nội",
+    "LAH": "Hà Nội",
+    "LCH": "Bắc Ninh",
+    "NTS": "TP.HCM",
+    "PKA": "Hà Nội",
+    "RMIT": "TP.HCM",
+    "SIU": "TP.HCM",
+    "SNH": "TP.HCM",
+    "THU": "Hưng Yên",
+    "TMU": "Hà Nội",
+    "TTH": "Khánh Hòa",
+    "UTE": "TP.HCM",
+    "VPH": "TP.HCM"
+  }
+}

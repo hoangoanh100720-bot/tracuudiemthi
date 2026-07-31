@@ -1,5 +1,7 @@
 import Link from "next/link";
 
+import { congCuSanSang } from "@/lib/cong-cu";
+
 import styles from "./Footer.module.css";
 
 /**
@@ -9,36 +11,48 @@ import styles from "./Footer.module.css";
  * liệu" và "Ban biên tập" cho Google thấy đứng sau dữ liệu là người thật, có
  * trách nhiệm. Với site tra cứu, đó là yếu tố xếp hạng thực sự chứ không phải
  * hình thức.
+ *
+ * ⚠️ MỌI LIÊN KẾT Ở ĐÂY PHẢI TRỎ TỚI TRANG CÓ THẬT.
+ * Footer xuất hiện trên mọi trang, nên một liên kết gãy ở đây là một liên kết
+ * gãy nhân với toàn bộ site — Googlebot gặp nó ở mọi lượt crawl. Vì vậy cột
+ * "Công cụ" lấy từ `congCuSanSang()` (đã lọc cờ `san_sang`) thay vì viết tay:
+ * công cụ chưa làm xong sẽ tự động không xuất hiện.
  */
 
+const COT_CHINH = {
+  tieu_de: "Tuyển sinh đại học",
+  lien_ket: [
+    { nhan: "Điểm chuẩn tất cả các trường", href: "/diem-chuan" },
+    { nhan: "Danh sách trường đại học", href: "/dai-hoc" },
+    { nhan: "Ngành đào tạo", href: "/nganh-hoc" },
+    { nhan: "Tổ hợp môn xét tuyển", href: "/to-hop-mon" },
+  ],
+};
+
+const COT_VE_CHUNG_TOI = {
+  tieu_de: "Về chúng tôi",
+  lien_ket: [
+    { nhan: "Nguồn dữ liệu", href: "/nguon-du-lieu" },
+    { nhan: "Ban biên tập", href: "/ban-bien-tap" },
+    { nhan: "Liên hệ", href: "/lien-he" },
+    { nhan: "Điều khoản sử dụng", href: "/dieu-khoan" },
+  ],
+};
+
 const COT = [
-  {
-    tieu_de: "Tuyển sinh đại học",
-    lien_ket: [
-      { nhan: "Điểm chuẩn tất cả các trường", href: "/diem-chuan" },
-      { nhan: "Danh sách trường đại học", href: "/dai-hoc" },
-      { nhan: "Ngành đào tạo", href: "/nganh-hoc" },
-      { nhan: "Tổ hợp môn xét tuyển", href: "/to-hop-mon" },
-    ],
-  },
+  COT_CHINH,
   {
     tieu_de: "Công cụ",
     lien_ket: [
-      { nhan: "Tính điểm xét tuyển", href: "/cong-cu/tinh-diem-xet-tuyen" },
-      { nhan: "Tính điểm học bạ", href: "/cong-cu/tinh-diem-hoc-ba" },
-      { nhan: "Quy đổi điểm giữa phương thức", href: "/cong-cu/quy-doi-diem" },
-      { nhan: "Đếm ngược kỳ thi", href: "/cong-cu/dem-nguoc" },
+      ...congCuSanSang().map((c) => ({
+        nhan: c.ten_ngan,
+        href: `/cong-cu/${c.slug}`,
+      })),
+      // Luôn có ít nhất một mục để cột không rỗng khi mọi công cụ đều chưa xong
+      { nhan: "Tất cả công cụ", href: "/cong-cu" },
     ],
   },
-  {
-    tieu_de: "Về chúng tôi",
-    lien_ket: [
-      { nhan: "Nguồn dữ liệu", href: "/nguon-du-lieu" },
-      { nhan: "Ban biên tập", href: "/ban-bien-tap" },
-      { nhan: "Liên hệ", href: "/lien-he" },
-      { nhan: "Điều khoản sử dụng", href: "/dieu-khoan" },
-    ],
-  },
+  COT_VE_CHUNG_TOI,
 ];
 
 export function Footer() {

@@ -1,0 +1,28 @@
+.grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+}
+
+/* Mã tổ hợp là thứ người dùng quét mắt tìm — cho nó trọng lượng thị giác
+   lớn nhất trong thẻ. */
+.code {
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+}
+
+.subjects {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--muted);
+}

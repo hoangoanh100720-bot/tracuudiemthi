@@ -176,6 +176,7 @@ class GeminiPool:
         *,
         pdf_bytes: bytes | None = None,
         mime_type: str = "application/pdf",
+        temperature: float = 0.0,
     ) -> str:
         """Gọi Gemini, tự đổi key khi gặp lỗi quota.
 
@@ -183,6 +184,14 @@ class GeminiPool:
             prompt: Yêu cầu gửi cho model.
             pdf_bytes: Nội dung file PDF cần bóc tách. None nếu chỉ gửi text.
             mime_type: Kiểu dữ liệu của file đính kèm.
+            temperature: Giữ 0 cho mọi việc TRÍCH XUẤT dữ liệu — điểm chuẩn,
+                chỉ tiêu, học phí phải bóc đúng nguyên văn.
+
+                ⚠️ Chỉ nâng lên khi đang SINH VĂN BẢN cho người đọc. Sinh 364
+                đoạn giới thiệu trường ở temperature 0 sẽ cho ra 364 đoạn cùng
+                một khuôn câu — đúng dấu hiệu "spun content" mà Google phạt.
+                Khi đó dùng 0.6–0.8, và các dữ kiện vẫn phải nằm sẵn trong
+                prompt để model không có gì để bịa.
 
         Returns:
             Phần text model trả về.
@@ -206,9 +215,10 @@ class GeminiPool:
 
         payload = {
             "contents": [{"parts": parts}],
-            # temperature=0 vì đây là việc TRÍCH XUẤT dữ liệu, không phải sáng tác.
-            # Điểm chuẩn phải bóc đúng nguyên văn, không được model "đoán" thêm.
-            "generationConfig": {"temperature": 0, "maxOutputTokens": 8192},
+            # Mặc định 0: phần lớn lời gọi trong dự án là TRÍCH XUẤT dữ liệu,
+            # không phải sáng tác. Điểm chuẩn phải bóc đúng nguyên văn, không
+            # được model "đoán" thêm. Xem docstring về khi nào được nâng lên.
+            "generationConfig": {"temperature": temperature, "maxOutputTokens": 8192},
         }
 
         loi_cuoi: str = ""

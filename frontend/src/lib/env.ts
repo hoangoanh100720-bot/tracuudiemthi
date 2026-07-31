@@ -31,6 +31,13 @@ const clientSchema = z.object({
   NEXT_PUBLIC_SITE_NAME: z.string().min(1).default("Tra cứu điểm thi"),
   NEXT_PUBLIC_GA_ID: z.string().optional().default(""),
   NEXT_PUBLIC_ADSENSE_CLIENT: z.string().optional().default(""),
+
+  // Kênh tư vấn CỦA SITE — dùng khi thí sinh hỏi về cách nộp hồ sơ, quy chế,
+  // chọn nguyện vọng: những câu hỏi không thuộc riêng một trường nào.
+  // Để rỗng thì nút liên hệ chỉ hiện kênh chính thức của trường.
+  NEXT_PUBLIC_ZALO_OA: z.string().optional().default(""),
+  NEXT_PUBLIC_FACEBOOK_PAGE: z.string().optional().default(""),
+  NEXT_PUBLIC_HOTLINE: z.string().optional().default(""),
 });
 
 function doc<T extends z.ZodTypeAny>(schema: T, nguon: unknown, nhan: string): z.infer<T> {
@@ -59,6 +66,9 @@ export const clientEnv = doc(
     NEXT_PUBLIC_SITE_NAME: process.env.NEXT_PUBLIC_SITE_NAME,
     NEXT_PUBLIC_GA_ID: process.env.NEXT_PUBLIC_GA_ID,
     NEXT_PUBLIC_ADSENSE_CLIENT: process.env.NEXT_PUBLIC_ADSENSE_CLIENT,
+    NEXT_PUBLIC_ZALO_OA: process.env.NEXT_PUBLIC_ZALO_OA,
+    NEXT_PUBLIC_FACEBOOK_PAGE: process.env.NEXT_PUBLIC_FACEBOOK_PAGE,
+    NEXT_PUBLIC_HOTLINE: process.env.NEXT_PUBLIC_HOTLINE,
   },
   "phía client"
 );

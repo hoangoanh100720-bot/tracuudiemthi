@@ -106,6 +106,63 @@ def tai_trang(
     raise httpx.HTTPError(f"Không tải được {url} sau {max_retries} lần: {loi_cuoi}")
 
 
+def gui_form(
+    url: str,
+    data: dict[str, str],
+    *,
+    timeout: float = 30.0,
+    max_retries: int = 3,
+    referer: str = "",
+) -> str:
+    """Gửi form POST và trả về HTML.
+
+    Cần cho các cổng ASP.NET cũ (điển hình là cổng tuyển sinh của Bộ GD&ĐT):
+    danh sách chỉ lấy được qua POST form, GET trả 302 về trang lỗi.
+
+    Đi qua cùng `_limiter` với `tai_trang()` — POST cũng là tải trang, không có
+    lý do gì được phép bắn nhanh hơn.
+
+    Args:
+        referer: Một số cổng từ chối request không có Referer cùng site.
+            Truyền URL trang chứa form khi gặp trường hợp đó.
+    """
+    domain = urlparse(url).netloc
+    headers = {
+        "User-Agent": settings.crawler_user_agent,
+        "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "vi-VN,vi;q=0.9",
+        "Content-Type": "application/x-www-form-urlencoded",
+        "X-Requested-With": "XMLHttpRequest",
+    }
+    if referer:
+        headers["Referer"] = referer
+
+    loi_cuoi: Exception | None = None
+
+    for lan in range(1, max_retries + 1):
+        _limiter.cho(domain)
+        try:
+            with httpx.Client(timeout=timeout, follow_redirects=True) as client:
+                resp = client.post(url, headers=headers, data=data)
+
+            if resp.status_code >= 500:
+                cho = min(2 ** lan, 30)
+                logger.warning("%s trả %d, chờ %ds (lần %d)", url, resp.status_code, cho, lan)
+                time.sleep(cho)
+                continue
+
+            resp.raise_for_status()
+            return resp.text
+
+        except httpx.HTTPError as exc:
+            loi_cuoi = exc
+            logger.warning("Lỗi POST %s (lần %d/%d): %s", url, lan, max_retries, exc)
+            if lan < max_retries:
+                time.sleep(min(2 ** lan, 30))
+
+    raise httpx.HTTPError(f"Không POST được {url} sau {max_retries} lần: {loi_cuoi}")
+
+
 def tai_file(url: str, *, timeout: float = 120.0) -> bytes:
     """Tải file nhị phân (PDF đề án tuyển sinh).
 

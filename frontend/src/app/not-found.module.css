@@ -1,0 +1,107 @@
+/* =============================================================================
+   TRANG 404
+   Bố cục căn giữa theo chiều dọc nhưng chữ căn LỀ TRÁI — khối văn bản dài căn
+   giữa rất khó đọc vì mắt mất điểm bắt đầu mỗi dòng.
+   ========================================================================== */
+
+.wrap {
+  max-width: 40rem;
+  /* margin-inline: auto căn khối vào giữa trang, còn chữ bên trong vẫn trái */
+  margin-inline: auto;
+  padding-block: var(--space-16) var(--space-20);
+}
+
+/* Con số 404 dùng gradient của hệ — đây đúng là bề mặt trang trí nên hợp lệ.
+   background-clip: text cần cả tiền tố -webkit- để chạy trên Safari. */
+.code {
+  font-family: var(--font-serif);
+  font-size: clamp(4rem, 3rem + 8vw, 7rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin-bottom: var(--space-4);
+  background: linear-gradient(120deg, var(--grad-from), var(--grad-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  /* Dự phòng: nếu trình duyệt không hỗ trợ background-clip thì màu này hiện ra
+     thay vì chữ trong suốt (tức là biến mất hoàn toàn). */
+  -webkit-text-fill-color: transparent;
+}
+
+@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+  .code {
+    color: var(--accent);
+    -webkit-text-fill-color: var(--accent);
+  }
+}
+
+.title {
+  margin-bottom: var(--space-4);
+}
+
+.lead {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  max-width: 34rem;
+  margin-bottom: var(--space-8);
+}
+
+/* ------------------------------------------------------------ Ô tìm kiếm */
+
+.form {
+  display: flex;
+  gap: var(--space-2);
+  max-width: 30rem;
+  margin-bottom: var(--space-12);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;   /* thiếu dòng này input tràn khỏi flex ở màn hẹp */
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  font-size: var(--text-base);
+  transition: border-color var(--dur) var(--ease-out),
+              box-shadow var(--dur) var(--ease-out);
+}
+
+.input:focus {
+  outline: none;   /* thay bằng vòng sáng ngay dưới, không bỏ trống */
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+@media (max-width: 480px) {
+  .form { flex-direction: column; }
+}
+
+/* ---------------------------------------------------------------- Đường ra */
+
+.grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 560px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.tileTitle {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.tileDesc {
+  font-size: var(--text-sm);
+  color: var(--muted);
+}

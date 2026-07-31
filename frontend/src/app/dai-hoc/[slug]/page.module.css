@@ -1,0 +1,130 @@
+.layout {
+  display: grid;
+  gap: var(--space-10);
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+/* Cột phụ cố định 300px: đủ rộng cho bảng thông tin, không ăn tranh chỗ đọc
+   của cột chính. Chỉ tách cột từ 900px trở lên — hẹp hơn thì hai cột đều chật. */
+@media (min-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr) 300px; }
+}
+
+.main { min-width: 0; }
+
+.section { margin-top: var(--space-12); }
+
+.sectionTitle {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-5);
+}
+
+/* --------------------------------------------------------- Danh sách ngành */
+
+.majorList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 620px) {
+  .majorList { grid-template-columns: repeat(2, 1fr); }
+}
+
+.majorLink {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.45;
+  transition: border-color var(--dur) var(--ease-out),
+              color var(--dur) var(--ease-out);
+}
+
+.majorLink:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+.majorCode {
+  flex-shrink: 0;
+  font-size: var(--text-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------- Cột phụ */
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  position: sticky;
+  top: calc(64px + var(--space-5));   /* chiều cao header + khoảng thở */
+}
+
+@media (max-width: 899px) {
+  /* Bỏ sticky trên màn hình hẹp — cột phụ nằm dưới nội dung, dính vào
+     viewport sẽ chắn mất phần đang đọc. */
+  .side { position: static; }
+}
+
+.sideTitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: var(--space-4);
+}
+
+.info {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.info dt {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.info dd {
+  margin: 0;
+  text-align: right;
+  color: var(--text);
+}
+
+/* Email trường thường dài hơn cột (tuyensinh.hvannd@gmail.com). Cho phép ngắt
+   giữa chuỗi thay vì để tràn ra ngoài thẻ — dài quá thì xuống dòng vẫn đọc
+   được, còn tràn thì vỡ bố cục. */
+.email {
+  overflow-wrap: anywhere;
+  font-size: var(--text-xs);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.linkCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+}

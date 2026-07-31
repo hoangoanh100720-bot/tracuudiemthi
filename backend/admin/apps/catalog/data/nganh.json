@@ -1,0 +1,2649 @@
+{
+  "_meta": {
+    "mo_ta": "Danh mục thống kê ngành đào tạo cấp IV — Thông tư 09/2022/TT-BGDĐT",
+    "sinh_boi": "tools/fetch-danh-muc/run.py",
+    "sinh_ngay": "2026-07-23",
+    "so_ban_ghi": 377
+  },
+  "data": [
+    {
+      "ghi_chu": "",
+      "ma": "7140101",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục học"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7140103",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ giáo dục"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140114",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý giáo dục"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140201",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Mầm non"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140202",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Tiểu học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140203",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Đặc biệt"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140204",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Công dân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140205",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Chính trị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140206",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Thể chất"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Chuyển đến nhóm ngành 78103",
+      "ma": "7140207",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Huấn luyện thể thao"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140208",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục Quốc phòng – An ninh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140209",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Toán học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140210",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tin học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140211",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Vật lý"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140212",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Hóa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140213",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Sinh học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140214",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Kỹ thuật công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140215",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Kỹ thuật nông nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140217",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Ngữ văn"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140218",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Lịch sử"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140219",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Địa lý"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140221",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Âm nhạc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140222",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Mỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140223",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Bana"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140224",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Ê đê"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140225",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Jrai"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140226",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Khmer"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140227",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng H’mong"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140228",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Chăm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140229",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng M’nông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140230",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Xêđăng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140231",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Anh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140232",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Nga"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140233",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Pháp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140234",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Trung Quốc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140235",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Đức"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140236",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Nhật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140237",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Tiếng Hàn Quốc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140245",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm nghệ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140246",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm công nghệ"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140247",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Khoa học tự nhiên"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7140248",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Giáo dục pháp luật"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7140249",
+      "ma_linh_vuc": "14",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sư phạm Lịch sử – Địa lý"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210101",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lý luận, lịch sử và phê bình mỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210103",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hội họa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210104",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đồ họa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210105",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Điêu khắc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210107",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Gốm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210110",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Mỹ thuật đô thị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210201",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Âm nhạc học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210203",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sáng tác âm nhạc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210204",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy âm nhạc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210205",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thanh nhạc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210207",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Biểu diễn nhạc cụ phương tây"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210208",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Piano"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210209",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nhạc Jazz"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210210",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Biểu diễn nhạc cụ truyền thống"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210221",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lý luận, lịch sử và phê bình sân khấu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210225",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Biên kịch sân khấu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210226",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Diễn viên sân khấu kịch hát"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210227",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đạo diễn sân khấu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210231",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lý luận, lịch sử và phê bình điện ảnh, truyền hình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210233",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Biên kịch điện ảnh, truyền hình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210234",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Diễn viên kịch, điện ảnh – truyền hình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210235",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đạo diễn điện ảnh, truyền hình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210236",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quay phim"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210241",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lý luận, lịch sử và phê bình múa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210242",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Diễn viên múa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210243",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Biên đạo múa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210244",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Huấn luyện múa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210301",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nhiếp ảnh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210302",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ điện ảnh, truyền hình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210303",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiết kế âm thanh, ánh sáng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210402",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiết kế công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210403",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiết kế đồ họa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210404",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiết kế thời trang"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7210406",
+      "ma_linh_vuc": "21",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiết kế mỹ thuật sân khấu, điện ảnh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220101",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tiếng Việt và văn hóa Việt Nam"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220104",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hán Nôm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220105",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Jrai"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220106",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Khmer"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220107",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ H’mong"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220108",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Chăm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220110",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sáng tác văn học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220112",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Văn hóa các dân tộc thiểu số Việt Nam"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220201",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Anh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220202",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Nga"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220203",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Pháp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220204",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Trung Quốc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220205",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Đức"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220206",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Tây Ban Nha"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220207",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Bồ Đào Nha"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220208",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Italia"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220209",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Nhật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220210",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Hàn Quốc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7220211",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ Ảrập"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229001",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Triết học"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Sửa mã ngành (mã cũ là 729008)",
+      "ma": "7229008",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chủ nghĩa xã hội khoa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229009",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tôn giáo học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229010",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lịch sử"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229020",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Ngôn ngữ học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229030",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Văn học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229040",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Văn hóa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229042",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý văn hóa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7229045",
+      "ma_linh_vuc": "22",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Gia đình học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310101",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310102",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế chính trị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310104",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế đầu tư"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310105",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế phát triển"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310106",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế quốc tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310107",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thống kê kinh tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310108",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Toán kinh tế"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7310109",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế số"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310201",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chính trị học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310202",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Xây dựng Đảng và chính quyền nhà nước"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310205",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý nhà nước"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310206",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quan hệ quốc tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310301",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Xã hội học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310302",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nhân học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310401",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tâm lý học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310403",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tâm lý học giáo dục"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310501",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Địa lý học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310601",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quốc tế học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310602",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Châu Á học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310607",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thái Bình Dương học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310608",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đông phương học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310612",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Trung Quốc học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310613",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nhật Bản học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310614",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hàn Quốc học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310620",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đông Nam Á học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7310630",
+      "ma_linh_vuc": "31",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Việt Nam học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320101",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Báo chí"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320104",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Truyền thông đa phương tiện"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320105",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Truyền thông đại chúng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320106",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ truyền thông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320107",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Truyền thông quốc tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320108",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quan hệ công chúng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320201",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thông tin – Thư viện"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320205",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý thông tin"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320303",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lưu trữ học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320305",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bảo tàng học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320401",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Xuất bản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7320402",
+      "ma_linh_vuc": "32",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh doanh xuất bản phẩm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340101",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản trị kinh doanh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340115",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Marketing"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340116",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bất động sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340120",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh doanh quốc tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340121",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh doanh thương mại"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340122",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thương mại điện tử"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340123",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh doanh thời trang và dệt may"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340201",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tài chính – Ngân hàng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340204",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bảo hiểm"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7340205",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ tài chính"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340301",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kế toán"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340302",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kiểm toán"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340401",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học quản lý"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340403",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý công"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340404",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản trị nhân lực"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340405",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hệ thống thông tin quản lý"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340406",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản trị văn phòng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340408",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quan hệ lao động"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7340409",
+      "ma_linh_vuc": "34",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý dự án"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7380101",
+      "ma_linh_vuc": "38",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Luật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7380102",
+      "ma_linh_vuc": "38",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Luật hiến pháp và luật hành chính"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7380103",
+      "ma_linh_vuc": "38",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Luật dân sự và tố tụng dân sự"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7380104",
+      "ma_linh_vuc": "38",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Luật hình sự và tố tụng hình sự"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7380107",
+      "ma_linh_vuc": "38",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Luật kinh tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7380108",
+      "ma_linh_vuc": "38",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Luật quốc tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7420101",
+      "ma_linh_vuc": "42",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sinh học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7420201",
+      "ma_linh_vuc": "42",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ sinh học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7420202",
+      "ma_linh_vuc": "42",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật sinh học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7420203",
+      "ma_linh_vuc": "42",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Sinh học ứng dụng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440101",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiên văn học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440102",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Vật lý học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440106",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Vật lý nguyên tử và hạt nhân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440110",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Cơ học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440112",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hóa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440122",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học vật liệu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440201",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Địa chất học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440212",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bản đồ học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440217",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Địa lý tự nhiên"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Sửa mã ngành (mã cũ là 7440221)",
+      "ma": "7440222",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khí tượng và khí hậu học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440224",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thủy văn học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440228",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hải dương học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7440301",
+      "ma_linh_vuc": "44",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học môi trường"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7460101",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Toán học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7460107",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học tính toán"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7460108",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học dữ liệu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7460112",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Toán ứng dụng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7460115",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Toán cơ"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7460117",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Toán tin"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7460201",
+      "ma_linh_vuc": "46",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thống kê"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480101",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học máy tính"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480102",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Mạng máy tính và truyền thông dữ liệu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480103",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật phần mềm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480104",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hệ thống thông tin"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480106",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật máy tính"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7480107",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Trí tuệ nhân tạo"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480108",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật máy tính"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480201",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ thông tin"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7480202",
+      "ma_linh_vuc": "48",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "An toàn thông tin"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510101",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật kiến trúc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510102",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật công trình xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510103",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510104",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật giao thông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510105",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật vật liệu xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510201",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật cơ khí"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510202",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ chế tạo máy"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510203",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật cơ điện tử"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510205",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật ô tô"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510206",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật nhiệt"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510207",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật tàu thủy"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510211",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bảo dưỡng công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510301",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật điện, điện tử"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510302",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật điện tử – viễn thông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510303",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật điều khiển và tự động hóa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510401",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật hóa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510402",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ vật liệu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510406",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật môi trường"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510407",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật hạt nhân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510601",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510604",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510605",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Logistics và Quản lý chuỗi cung ứng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510701",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ dầu khí và khai thác dầu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7510801",
+      "ma_linh_vuc": "51",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ kỹ thuật in"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520101",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Cơ kỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520103",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật cơ khí"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520114",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật cơ điện tử"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520115",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật nhiệt"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520116",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật cơ khí động lực"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520117",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520118",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hệ thống công nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520120",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hàng không"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520121",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật không gian"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520122",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật tàu thủy"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520130",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật ô tô"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520137",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật in"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7520138",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hàng hải"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520201",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật điện"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520204",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật rađa – dẫn đường"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520205",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật thủy âm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520206",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật biển"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520207",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật điện tử – viễn thông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520212",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật y sinh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520216",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật điều khiển và tự động hóa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520301",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hóa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520309",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật vật liệu"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520310",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật vật liệu kim loại"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520312",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật dệt"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520320",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật môi trường"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520401",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Vật lý kỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520402",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hạt nhân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520501",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật địa chất"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520502",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật địa vật lý"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520503",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật trắc địa – bản đồ"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520601",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật mỏ"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520602",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật thăm dò và khảo sát"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520604",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật dầu khí"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7520607",
+      "ma_linh_vuc": "52",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật tuyển khoáng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540101",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ thực phẩm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540102",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật thực phẩm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540104",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ sau thu hoạch"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540105",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ chế biến thủy sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540106",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đảm bảo chất lượng và an toàn thực phẩm"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540202",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ sợi, dệt"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540203",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ vật liệu dệt, may"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540204",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ dệt, may"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7540206",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ da giày"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7549001",
+      "ma_linh_vuc": "54",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ chế biến lâm sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580101",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kiến trúc"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580102",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kiến trúc cảnh quan"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580103",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kiến trúc nội thất"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580104",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kiến trúc đô thị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580105",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quy hoạch vùng và đô thị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580106",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý đô thị và công trình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580108",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thiết kế nội thất"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580111",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bảo tồn di sản kiến trúc – Đô thị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580112",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Đô thị học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580201",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580202",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật xây dựng công trình thủy"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580203",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật xây dựng công trình biển"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580205",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật xây dựng công trình giao thông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580210",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật cơ sở hạ tầng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580211",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Địa kỹ thuật xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580212",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật tài nguyên nước"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580213",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật cấp thoát nước"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580301",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7580302",
+      "ma_linh_vuc": "58",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý xây dựng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620101",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nông nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620102",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khuyến nông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620103",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học đất"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620105",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chăn nuôi"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620109",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nông học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620110",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học cây trồng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620112",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bảo vệ thực vật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620113",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công nghệ rau hoa quả và cảnh quan"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620114",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh doanh nông nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620115",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế nông nghiệp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620116",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Phát triển nông thôn"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620201",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lâm học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620202",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lâm nghiệp đô thị"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620205",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Lâm sinh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620211",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý tài nguyên rừng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620301",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Nuôi trồng thủy sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620302",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bệnh học thủy sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620303",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học thủy sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620304",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khai thác thủy sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7620305",
+      "ma_linh_vuc": "62",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý thủy sản"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7640101",
+      "ma_linh_vuc": "64",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thú y"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720101",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Y khoa"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720110",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Y học dự phòng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720115",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Y học cổ truyền"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720201",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Dược học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720203",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hóa dược"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720301",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Điều dưỡng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720302",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hộ sinh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720401",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Dinh dưỡng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720501",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Răng – Hàm – Mặt"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720502",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật phục hình răng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720601",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật xét nghiệm y học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720602",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hình ảnh y học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720603",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật Phục hồi chức năng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720701",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Y tế công cộng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720801",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tổ chức và Quản lý y tế"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7720802",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý bệnh viện"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7729001",
+      "ma_linh_vuc": "72",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Y sinh học thể dục thể thao"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7760101",
+      "ma_linh_vuc": "76",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công tác xã hội"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7760102",
+      "ma_linh_vuc": "76",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Công tác thanh thiếu niên"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Sửa mã ngành (mã cũ là 8760103)",
+      "ma": "7760103",
+      "ma_linh_vuc": "76",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hỗ trợ giáo dục người khuyết tật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7810101",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Du lịch"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7810103",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản trị dịch vụ du lịch và lữ hành"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7810201",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản trị khách sạn"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7810202",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản trị nhà hàng và dịch vụ ăn uống"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7810301",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý thể dục thể thao"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Ngành chuyển đến từ nhóm ngành 71402 (mã cũ là 7140207)",
+      "ma": "7810302",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Huấn luyện thể thao"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7810501",
+      "ma_linh_vuc": "81",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế gia đình"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7840101",
+      "ma_linh_vuc": "84",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khai thác vận tải"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7840102",
+      "ma_linh_vuc": "84",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý hoạt động bay"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7840104",
+      "ma_linh_vuc": "84",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế vận tải"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7840106",
+      "ma_linh_vuc": "84",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Khoa học hàng hải"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7850101",
+      "ma_linh_vuc": "85",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý tài nguyên và môi trường"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7850102",
+      "ma_linh_vuc": "85",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kinh tế tài nguyên thiên nhiên"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7850103",
+      "ma_linh_vuc": "85",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý đất đai"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7850201",
+      "ma_linh_vuc": "85",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Bảo hộ lao động"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860101",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Trinh sát an ninh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860102",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Trinh sát cảnh sát"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7860103",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Trinh sát kỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860104",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Điều tra hình sự"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Bổ sung ngành mới",
+      "ma": "7860107",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật Công an nhân dân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860108",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Kỹ thuật hình sự"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860109",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý nhà nước về an ninh trật tự"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860110",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quản lý trật tự an toàn giao thông"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860111",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Thi hành án hình sự và hỗ trợ tư pháp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860112",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tham mưu, chỉ huy công an nhân dân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860113",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Phòng cháy chữa cháy và cứu nạn cứu hộ"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860116",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hậu cần công an nhân dân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860117",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tình báo an ninh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860201",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Lục quân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860202",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Hải quân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860203",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Không quân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860204",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Phòng không"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860205",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Pháo binh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860206",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Tăng – thiết giáp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860207",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy tham mưu Đặc công"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860214",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Biên phòng"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860217",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Tình báo quân sự"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860218",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Hậu cần quân sự"
+    },
+    {
+      "ghi_chu": "Có hiệu lực áp dụng từ ngày 22/7/2022 · Sửa mã ngành (mã cũ là 7860220)",
+      "ma": "7860219",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy, tham mưu thông tin"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860220",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy, quản lý kỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860222",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Quân sự cơ sở"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860226",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy kỹ thuật Phòng không"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860227",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy kỹ thuật Tăng – thiết giáp"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860228",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy kỹ thuật công binh"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860229",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy kỹ thuật hóa học"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860231",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Trinh sát kỹ thuật"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860232",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy kỹ thuật hải quân"
+    },
+    {
+      "ghi_chu": "",
+      "ma": "7860233",
+      "ma_linh_vuc": "86",
+      "nguon_url": "https://thuvienphapluat.vn/van-ban/Giao-duc/Thong-tu-09-2022-TT-BGDDT-Danh-muc-thong-ke-nganh-dao-tao-giao-duc-dai-hoc-516993.aspx",
+      "ten": "Chỉ huy kỹ thuật tác chiến điện tử"
+    }
+  ]
+}

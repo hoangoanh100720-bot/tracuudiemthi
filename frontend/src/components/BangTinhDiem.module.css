@@ -1,0 +1,287 @@
+/* =============================================================================
+   BẢNG TÍNH ĐIỂM
+   Bố cục hai cột: form bên trái, kết quả bên phải và DÍNH khi cuộn.
+   Ở mobile kết quả nằm TRÊN form — người dùng cuộn xuống nhập rồi phải thấy
+   ngay con số đổi, không phải cuộn ngược lên.
+   ========================================================================== */
+
+.wrap {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+  margin-bottom: var(--space-16);
+}
+
+@media (min-width: 900px) {
+  .wrap {
+    /* Form rộng hơn kết quả: nó chứa nhiều trường hơn và cần chỗ thở */
+    grid-template-columns: 1.25fr 1fr;
+    align-items: start;
+  }
+}
+
+/* ================================================================== FORM */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  /* Ở mobile đẩy form xuống DƯỚI kết quả */
+  order: 2;
+}
+
+@media (min-width: 900px) {
+  .form { order: 1; }
+}
+
+.fieldset {
+  padding: var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  /* Trình duyệt cho fieldset margin/padding mặc định rất lạ — reset tường minh */
+  margin: 0;
+  min-width: 0;
+}
+
+.legend {
+  /* legend mặc định nằm đè lên viền; padding-inline: 0 + float bỏ hành vi đó
+     bằng cách để nó thành một khối bình thường ở đầu fieldset. */
+  padding: 0;
+  margin-bottom: var(--space-1);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.hint {
+  margin-bottom: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--muted);
+}
+
+.hint strong { color: var(--text-secondary); font-weight: 600; }
+
+/* ------------------------------------------------------------ Ô nhập điểm */
+
+.diemRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+.diemField {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.label {
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-3);
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  /* Điểm số phải căn giữa và dùng chữ số đều bề ngang: ba ô cạnh nhau sẽ tạo
+     thành một hàng thẳng, mắt so sánh được ngay. */
+  text-align: center;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  transition: border-color var(--dur) var(--ease-out),
+              box-shadow var(--dur) var(--ease-out);
+}
+
+.input::placeholder { font-weight: 400; color: var(--muted); }
+
+.input:focus {
+  outline: none;   /* thay bằng vòng sáng ngay dưới, không bỏ trống */
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+/* Trạng thái lỗi: đổi VIỀN + có chữ báo lỗi bên dưới.
+   Không bao giờ chỉ dùng màu — người không phân biệt được màu vẫn phải biết. */
+.inputLoi {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.inputLoi:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px var(--danger-soft);
+}
+
+.loi {
+  font-size: var(--text-xs);
+  color: var(--danger);
+  font-weight: 500;
+}
+
+/* ------------------------------------------------------------------ Select */
+
+.select {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  font-size: var(--text-base);
+  cursor: pointer;
+  /* Bỏ giao diện gốc để mũi tên và bo góc đồng bộ giữa các trình duyệt, rồi tự
+     vẽ mũi tên bằng SVG nhúng dạng data URI (không tốn thêm request nào). */
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1.5 6 6.5l5-5' stroke='%23857a6d' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--space-4) center;
+  padding-right: var(--space-10);
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.moTa {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ================================================================ KẾT QUẢ */
+
+.ketQua {
+  order: 1;   /* ở mobile: kết quả lên TRÊN form */
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--accent-border);
+  /* Nền chuyển sắc rất nhạt — đây là bề mặt trang trí nên dùng gradient hợp lệ.
+     Chữ bên trên vẫn là --text trên nền gần như đơn sắc, tương phản không đổi. */
+  background:
+    linear-gradient(160deg, var(--accent-soft) 0%, var(--surface) 55%);
+}
+
+@media (min-width: 900px) {
+  .ketQua {
+    order: 2;
+    position: sticky;
+    /* 64px chiều cao header sticky + một nhịp thở */
+    top: calc(64px + var(--space-4));
+  }
+}
+
+.kqLabel {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+/* Con số là ngôi sao của trang này — cho nó kích thước xứng đáng.
+   clamp() để ở 320px nó không tràn ra ngoài thẻ. */
+.kqSo {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 2rem + 6vw, 4.25rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.kqTrong {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 2rem + 6vw, 4.25rem);
+  font-weight: 600;
+  line-height: 1;
+  color: var(--border-strong);
+}
+
+/* ------------------------------------------------------------- Thanh đo */
+
+.meterWrap {
+  margin-block: var(--space-5) var(--space-6);
+}
+
+.meterScale {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------ Bóc tách */
+
+.boc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--accent-border);
+}
+
+.bocRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.bocRow dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-secondary);
+}
+
+.bocRow dd {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.bocNhanManh dd { color: var(--amber); }
+
+.bocTong {
+  margin-top: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--accent-border);
+  font-size: var(--text-base);
+}
+
+.bocTong dt { color: var(--text); font-weight: 600; }
+.bocTong dd { color: var(--accent); font-size: var(--text-lg); }
+
+/* --------------------------------------------------------- Chú thích */
+
+.canhBao {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--amber-soft);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+
+.thamKhao {
+  margin-top: var(--space-4);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+  color: var(--muted);
+}

@@ -1,0 +1,90 @@
+/* =============================================================================
+   TRANG BAN BIÊN TẬP
+   ========================================================================== */
+
+.h2 { margin-bottom: var(--space-6); }
+
+.ds {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+  list-style: none;
+  padding: 0;
+}
+
+@media (min-width: 800px) {
+  .ds { grid-template-columns: repeat(3, 1fr); }
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.itemTen {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.itemMoTa {
+  max-width: 60ch;
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* ---------------------------------------------------------- Nguyên tắc */
+
+.nguyenTac {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  list-style: none;
+  padding: 0;
+}
+
+.ntItem {
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+}
+
+.ntSo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.ntItem .itemMoTa { color: var(--text-secondary); }
+
+/* ---------------------------------------------------------------- CTA */
+
+.cta {
+  margin-block: var(--space-8) var(--space-20);
+  padding: var(--space-8);
+  border-radius: var(--radius-lg);
+  background: var(--bg-sunken);
+  border: 1px solid var(--border);
+}
+
+.ctaTitle { margin-bottom: var(--space-3); }
+
+.ctaText {
+  max-width: 56ch;
+  margin-bottom: var(--space-5);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}

@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "mo_ta": "Lĩnh vực đào tạo cấp II, suy ra từ chữ số thứ 2–3 của mã ngành",
+    "sinh_boi": "tools/fetch-danh-muc/run.py",
+    "sinh_ngay": "2026-07-23",
+    "so_ban_ghi": 23
+  },
+  "data": [
+    {
+      "ma": "14",
+      "ten": "Khoa học giáo dục và đào tạo giáo viên"
+    },
+    {
+      "ma": "21",
+      "ten": "Nghệ thuật"
+    },
+    {
+      "ma": "22",
+      "ten": "Nhân văn"
+    },
+    {
+      "ma": "31",
+      "ten": "Khoa học xã hội và hành vi"
+    },
+    {
+      "ma": "32",
+      "ten": "Báo chí và thông tin"
+    },
+    {
+      "ma": "34",
+      "ten": "Kinh doanh và quản lý"
+    },
+    {
+      "ma": "38",
+      "ten": "Pháp luật"
+    },
+    {
+      "ma": "42",
+      "ten": "Khoa học sự sống"
+    },
+    {
+      "ma": "44",
+      "ten": "Khoa học tự nhiên"
+    },
+    {
+      "ma": "46",
+      "ten": "Toán và thống kê"
+    },
+    {
+      "ma": "48",
+      "ten": "Máy tính và công nghệ thông tin"
+    },
+    {
+      "ma": "51",
+      "ten": "Công nghệ kỹ thuật"
+    },
+    {
+      "ma": "52",
+      "ten": "Kỹ thuật"
+    },
+    {
+      "ma": "54",
+      "ten": "Sản xuất và chế biến"
+    },
+    {
+      "ma": "58",
+      "ten": "Kiến trúc và xây dựng"
+    },
+    {
+      "ma": "62",
+      "ten": "Nông, lâm nghiệp và thuỷ sản"
+    },
+    {
+      "ma": "64",
+      "ten": "Thú y"
+    },
+    {
+      "ma": "72",
+      "ten": "Sức khoẻ"
+    },
+    {
+      "ma": "76",
+      "ten": "Dịch vụ xã hội"
+    },
+    {
+      "ma": "81",
+      "ten": "Du lịch, khách sạn, thể thao và dịch vụ cá nhân"
+    },
+    {
+      "ma": "84",
+      "ten": "Dịch vụ vận tải"
+    },
+    {
+      "ma": "85",
+      "ten": "Môi trường và bảo vệ môi trường"
+    },
+    {
+      "ma": "86",
+      "ten": "An ninh, quốc phòng"
+    }
+  ]
+}

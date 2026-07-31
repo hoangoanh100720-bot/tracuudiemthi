@@ -15,7 +15,9 @@ Tài liệu tự sinh: http://localhost:8001/docs
 
 from __future__ import annotations
 
+import asyncio
 import logging
+import sys
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request
@@ -23,8 +25,40 @@ from fastapi.responses import JSONResponse
 
 from api.core.config import settings
 from api.core.db import engine
-from api.routers import combos, internal, majors, universities
+from api.routers import combos, internal, majors, search, universities
 from api.services.cache import dong_redis, khoi_tao_redis
+
+# =============================================================================
+# ⚠️ VÁ LỖI ASYNCIO TRÊN WINDOWS — ĐỌC TRƯỚC KHI XOÁ
+#
+# TRIỆU CHỨNG
+# API chạy bình thường một lúc (trả 200 hàng trăm request), rồi đột ngột ngừng
+# nhận kết nối. Phía Next.js thấy "UND_ERR_SOCKET: other side closed" rồi
+# "ECONNREFUSED", và `next build` chết giữa chừng. Nhìn từ ngoài rất giống quá
+# tải, nên rất dễ đi sai hướng sang chuyện tăng worker hay giảm đồng thời.
+#
+# NGUYÊN NHÂN THẬT
+# Trên Windows, asyncio mặc định dùng ProactorEventLoop. Khi nhiều client ngắt
+# kết nối đột ngột (đúng kiểu `next build` prerender hàng trăm trang: mở, lấy
+# dữ liệu, đóng ngay), vòng lặp `accept` gặp
+#
+#     OSError: [WinError 64] The specified network name is no longer available
+#
+# và Proactor KHÔNG phục hồi được — vòng accept chết luôn. Tiến trình vẫn sống
+# nhưng không còn nhận kết nối mới nào nữa.
+#
+# CÁCH VÁ
+# Dùng SelectorEventLoop trên Windows. Nó không có lỗi này. Giới hạn 512 socket
+# của selector là quá đủ cho môi trường phát triển.
+#
+# 🔒 CHỈ ÁP DỤNG CHO WINDOWS. Production chạy Linux (uvloop/epoll) hoàn toàn
+# không dính lỗi này, và khối `if` dưới đây không chạy ở đó.
+#
+# ⚠️ PHẢI ĐẶT TRƯỚC KHI UVICORN TẠO VÒNG LẶP — tức là ở cấp module, không phải
+# trong lifespan. Đặt trong lifespan là đã muộn: vòng lặp đã được tạo xong.
+# =============================================================================
+if sys.platform == "win32":
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 logging.basicConfig(
     level=logging.INFO,
@@ -85,6 +119,7 @@ async def health() -> dict:
 app.include_router(universities.router, prefix="/v1", tags=["trường"])
 app.include_router(majors.router, prefix="/v1", tags=["ngành"])
 app.include_router(combos.router, prefix="/v1", tags=["tổ hợp"])
+app.include_router(search.router, prefix="/v1", tags=["tìm kiếm"])
 # Router nội bộ: cấp tham số sinh URL cho sitemap generator và
 # generateStaticParams. Xem tracuudiemthi_kientruc.md mục 8.4.
 app.include_router(internal.router, prefix="/internal", tags=["nội bộ"])

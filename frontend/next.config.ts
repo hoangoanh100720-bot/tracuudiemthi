@@ -31,10 +31,35 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_SITE_NAME: process.env.NEXT_PUBLIC_SITE_NAME ?? "",
     NEXT_PUBLIC_GA_ID: process.env.NEXT_PUBLIC_GA_ID ?? "",
     NEXT_PUBLIC_ADSENSE_CLIENT: process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "",
+    NEXT_PUBLIC_ZALO_OA: process.env.NEXT_PUBLIC_ZALO_OA ?? "",
+    NEXT_PUBLIC_FACEBOOK_PAGE: process.env.NEXT_PUBLIC_FACEBOOK_PAGE ?? "",
+    NEXT_PUBLIC_HOTLINE: process.env.NEXT_PUBLIC_HOTLINE ?? "",
   },
 
   images: {
     formats: ["image/avif", "image/webp"],
+  },
+
+  /**
+   * GIỚI HẠN ĐỒNG THỜI KHI PRERENDER
+   *
+   * Build sinh tĩnh ~555 trang, và sẽ lên hàng chục nghìn khi bật các phase sau
+   * của routes.manifest.ts. Mỗi trang là một lượt gọi FastAPI, nên mặc định của
+   * Next tạo ra một đợt dồn dập lên một tiến trình uvicorn duy nhất.
+   *
+   * 📌 Đây là hàng rào phòng xa, KHÔNG phải cách chữa cho lỗi build từng gặp.
+   * Lỗi "UND_ERR_SOCKET / ECONNREFUSED" hồi trước có nguyên nhân khác hẳn: một
+   * lỗi của asyncio ProactorEventLoop trên Windows làm chết vòng accept của
+   * API. Đã vá ở backend/api/main.py — xem khối chú thích WinError 64 ở đó.
+   *
+   * Giữ giới hạn này vì hai lý do vẫn còn đúng: API chạy một worker, và Redis
+   * có thể chưa bật ở máy phát triển (khi đó mọi lượt gọi đều xuống Postgres).
+   * Build chậm hơn một chút đổi lấy build không đứt — đánh đổi đúng, vì build
+   * hỏng thì chặn toàn bộ deploy.
+   */
+  experimental: {
+    staticGenerationMaxConcurrency: 4,
+    staticGenerationRetryCount: 3,
   },
 
   // Cho phép import từ backend/shared nếu cần dùng chung hằng số về sau

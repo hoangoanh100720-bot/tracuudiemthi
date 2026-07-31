@@ -58,9 +58,14 @@
   --space-16: 64px;
   --space-20: 80px;
 
+  /* Bán kính — nhóm đối tượng là học sinh 17–18 tuổi, quen giao diện ứng dụng
+     điện thoại. Bán kính lớn hơn đọc ra "thân thiện, hiện đại"; góc vuông đọc
+     ra "biểu mẫu hành chính". Nhưng bảng dữ liệu vẫn giữ --radius-sm: bo quá
+     nhiều ở mật độ cao làm các ô trông méo. */
   --radius-sm: 6px;
-  --radius: 10px;
-  --radius-lg: 16px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;     /* chỉ cho bề mặt lớn: hero, khối công cụ */
   --radius-full: 999px;
 
   /* ---------------------------------------------------------------------
@@ -79,11 +84,53 @@
   --text-secondary: hsl(28 16% 32%);
   --muted: hsl(30 12% 46%);           /* đạt 4.5:1 trên --bg */
 
-  --accent: hsl(172 48% 28%);         /* xanh ngọc trầm — màu hành động */
-  --accent-hover: hsl(172 52% 23%);
-  --accent-soft: hsl(172 34% 93%);    /* nền nhãn, hàng được chọn */
-  --accent-border: hsl(172 28% 78%);
+  /* Accent — dùng cho CHỮ và liên kết. Độ sáng bị khoá ở mức đảm bảo 5.9:1 trên
+     nền giấy. Muốn tươi hơn thì tăng độ bão hoà (S), KHÔNG tăng độ sáng (L):
+     tăng L là cách phổ biến nhất làm hỏng tương phản mà mắt không kịp nhận ra. */
+  --accent: hsl(168 58% 27%);         /* xanh ngọc — màu hành động · 5.9:1 ✓ */
+  --accent-hover: hsl(168 62% 22%);
+  --accent-soft: hsl(168 40% 93%);    /* nền nhãn, hàng được chọn */
+  --accent-border: hsl(168 30% 76%);
   --accent-fg: hsl(42 60% 99%);       /* chữ trên nền accent */
+
+  /* ---------------------------------------------------------------------
+     ACCENT TƯƠI — chỉ cho HÌNH KHỐI, không bao giờ cho chữ nhỏ.
+     Đạt 3.8:1 trên nền giấy: đủ chuẩn cho nét biểu đồ, icon, viền dày
+     (ngưỡng 3:1 của WCAG cho thành phần đồ hoạ) nhưng KHÔNG đủ cho body text.
+     Đây là cách lấy được cảm giác trẻ trung mà không phá tương phản.
+     --------------------------------------------------------------------- */
+  --accent-vivid: hsl(166 60% 38%);
+
+  /* ---------------------------------------------------------------------
+     GRADIENT — CHỈ dùng ở bề mặt trang trí: hero, ảnh OG, minh hoạ, nền chip.
+     🚫 Không bao giờ đặt chữ nhỏ trực tiếp lên gradient này.
+
+     Vì sao xanh ngọc → hổ phách: hai màu ĐÃ CÓ trong hệ, không thêm hue mới.
+     Chuyển sắc lạnh→ấm tạo cảm giác "bình minh", trẻ và có năng lượng, đồng
+     thời hoà với nền giấy hue 38. Thêm một hue thứ ba (hồng, tím) sẽ đẹp trong
+     một screenshot rồi phá vỡ toàn bộ hệ ở screenshot thứ hai.
+     --------------------------------------------------------------------- */
+  --grad-from: hsl(168 62% 34%);
+  --grad-to: hsl(28 88% 56%);
+  --grad-hero: radial-gradient(
+      110% 90% at 12% 0%,
+      hsl(168 55% 90% / 0.85) 0%,
+      transparent 62%
+    ),
+    radial-gradient(90% 80% at 92% 8%, hsl(30 88% 88% / 0.72) 0%, transparent 58%);
+
+  /* ---------------------------------------------------------------------
+     BIỂU ĐỒ — thang một sắc (sequential) theo hue accent.
+     Điểm chuẩn là dữ liệu CÓ THỨ TỰ (thấp → cao), nên dùng thang một sắc chứ
+     không phải nhiều màu rời rạc. Nhiều màu cho dữ liệu có thứ tự là lỗi đọc
+     biểu đồ hay gặp nhất: mắt không suy ra được thứ tự từ hue.
+     --------------------------------------------------------------------- */
+  --chart-1: hsl(168 30% 82%);
+  --chart-2: hsl(168 40% 68%);
+  --chart-3: hsl(168 48% 54%);
+  --chart-4: hsl(168 55% 42%);
+  --chart-5: hsl(168 62% 30%);
+  --chart-grid: hsl(34 20% 89%);      /* lưới phải MỜ hơn dữ liệu */
 
   /* Màu ngữ nghĩa — CHỈ dùng khi mang ý nghĩa, không trang trí */
   --amber: hsl(35 82% 45%);           /* mới cập nhật, cần chú ý */
@@ -134,11 +181,31 @@
     --muted: hsl(33 10% 60%);
 
     /* Accent phải SÁNG hơn trong dark để giữ tương phản với nền tối */
-    --accent: hsl(172 44% 58%);
-    --accent-hover: hsl(172 48% 66%);
-    --accent-soft: hsl(172 28% 17%);
-    --accent-border: hsl(172 22% 30%);
+    --accent: hsl(168 48% 60%);
+    --accent-hover: hsl(168 54% 68%);
+    --accent-soft: hsl(168 30% 17%);
+    --accent-border: hsl(168 24% 30%);
     --accent-fg: hsl(28 20% 10%);
+    --accent-vivid: hsl(166 55% 55%);
+
+    /* Gradient trong dark phải TRẦM hẳn xuống. Giữ nguyên độ bão hoà của light
+       mode sẽ tạo ra vệt sáng chói loà — lỗi dark mode phổ biến nhất. */
+    --grad-from: hsl(168 45% 42%);
+    --grad-to: hsl(28 62% 50%);
+    --grad-hero: radial-gradient(
+        110% 90% at 12% 0%,
+        hsl(168 40% 24% / 0.55) 0%,
+        transparent 62%
+      ),
+      radial-gradient(90% 80% at 92% 8%, hsl(28 40% 22% / 0.45) 0%, transparent 58%);
+
+    /* Thang biểu đồ đảo chiều: trong dark, giá trị CAO là màu SÁNG */
+    --chart-1: hsl(168 22% 30%);
+    --chart-2: hsl(168 30% 40%);
+    --chart-3: hsl(168 38% 50%);
+    --chart-4: hsl(168 46% 60%);
+    --chart-5: hsl(168 55% 72%);
+    --chart-grid: hsl(30 10% 22%);
 
     --amber: hsl(38 72% 62%);
     --amber-soft: hsl(36 30% 16%);
@@ -356,6 +423,83 @@ a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
 .badge-amber   { background: var(--amber-soft); color: var(--amber); }
 .badge-success { background: var(--success-soft); color: var(--success); }
 .badge-danger  { background: var(--danger-soft); color: var(--danger); }
+
+/* =============================================================================
+   THÀNH PHẦN — CHIP LỌC
+   Dùng cho lọc nhanh (năm, khối, tỉnh). Là <a> hoặc <button> thật, không phải
+   div — người dùng bàn phím phải tab tới được và Googlebot phải đi theo được.
+   ========================================================================== */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  /* min-height 40px: ngưỡng vùng chạm tối thiểu trên điện thoại. Phần lớn
+     traffic của site này là mobile — chip 28px cao sẽ liên tục bị bấm sai. */
+  min-height: 40px;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color var(--dur) var(--ease-out),
+              background-color var(--dur) var(--ease-out),
+              color var(--dur) var(--ease-out);
+}
+
+.chip:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Trạng thái đang chọn: đổi NỀN + ĐẬM CHỮ, không chỉ đổi màu.
+   aria-current="page" là nguồn sự thật, CSS chỉ đi theo — nhờ vậy trình đọc
+   màn hình và mắt thường nhận cùng một thông tin. */
+.chip[aria-current="page"],
+.chip[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-fg);
+  font-weight: 600;
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* =============================================================================
+   THÀNH PHẦN — THANH ĐO ĐIỂM (score meter)
+   Học sinh hiểu "24 điểm nằm ở đâu" bằng hình nhanh hơn nhiều so với bằng số.
+   Đây là thứ các đối thủ không có: họ chỉ in ra con số trong bảng.
+
+   Dùng phần tử ngữ nghĩa <meter> thay vì div lồng nhau — trình đọc màn hình
+   đọc được giá trị thật, và nó vẫn hoạt động khi CSS chưa tải.
+   ========================================================================== */
+
+.meter {
+  position: relative;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--bg-sunken);
+  overflow: hidden;
+}
+
+.meterFill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, var(--grad-from), var(--grad-to));
+  /* Chỉ animate transform — animate width sẽ buộc trình duyệt tính lại layout
+     mỗi khung hình và làm rớt INP. */
+  transform-origin: left center;
+  transition: transform 420ms var(--ease-out);
+}
 
 /* =============================================================================
    THÀNH PHẦN — BẢNG DỮ LIỆU

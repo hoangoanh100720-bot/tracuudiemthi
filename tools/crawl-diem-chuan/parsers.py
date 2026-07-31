@@ -53,7 +53,11 @@ class BanGhiDiemChuan:
 DIEM_MIN = Decimal("5")
 DIEM_MAX = Decimal("30")
 
-_RE_DIEM = re.compile(r"(\d{1,2}[.,]\d{1,2}|\d{1,2})")
+# ⚠️ RANH GIỚI TỪ (\b) Ở HAI ĐẦU LÀ BẮT BUỘC.
+# Thiếu nó, chuỗi "1250" (cột chỉ tiêu bị bóc nhầm) sẽ khớp thành "12" — một
+# con số nằm gọn trong khoảng điểm hợp lệ nên lọt qua mọi kiểm tra và âm thầm
+# ghi vào database. Có \b thì "1250" không khớp gì cả và sinh cảnh báo.
+_RE_DIEM = re.compile(r"\b(\d{1,2}[.,]\d{1,2}|\d{1,2})\b")
 _RE_MA_NGANH = re.compile(r"\b(\d{7})\b")
 _RE_TO_HOP = re.compile(r"\b([A-DVX]\d{2})\b")
 

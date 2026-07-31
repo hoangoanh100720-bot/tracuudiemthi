@@ -38,21 +38,24 @@ const LOI_TAT = [
     nhan: "Xem nhiều nhất",
   },
   {
+    href: "/dai-hoc",
+    tieu_de: "Trường đại học",
+    mo_ta: "Hồ sơ hơn 450 trường: ngành đào tạo, điểm chuẩn nhiều năm và thông tin liên hệ.",
+    nhan: null,
+  },
+  {
     href: "/nganh-hoc",
     tieu_de: "Ngành học",
     mo_ta: "Học gì, ra trường làm gì, trường nào đào tạo và cần bao nhiêu điểm.",
     nhan: null,
   },
   {
+    // ⚠️ Chỉ trỏ tới công cụ đã có trang thật. Xem lib/cong-cu.ts — công cụ có
+    // `san_sang: false` chưa tồn tại, đưa vào đây là tạo liên kết gãy ngay trên
+    // trang chủ, nơi Googlebot ghé nhiều nhất.
     href: "/cong-cu/tinh-diem-xet-tuyen",
     tieu_de: "Tính điểm xét tuyển",
-    mo_ta: "Tính điểm theo tổ hợp, cộng điểm ưu tiên và khu vực theo quy chế mới nhất.",
-    nhan: null,
-  },
-  {
-    href: "/cong-cu/quy-doi-diem",
-    tieu_de: "Quy đổi điểm",
-    mo_ta: "Đổi điểm giữa THPT, học bạ, đánh giá năng lực về cùng một thang so sánh.",
+    mo_ta: "Tính điểm theo tổ hợp, cộng ưu tiên khu vực và đối tượng theo đúng quy chế hiện hành.",
     nhan: "Mới",
   },
 ];

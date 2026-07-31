@@ -7,7 +7,7 @@ vụ trang có traffic cao nhất (`/dai-hoc/[slug]/diem-chuan`).
 from __future__ import annotations
 
 from fastapi import APIRouter, Depends, HTTPException, Query
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from api.core.db import get_db
@@ -39,6 +39,16 @@ def _dto_truong(t: University) -> dict:
         "logo": t.logo,
         "nam_thanh_lap": t.founded_year,
         "mo_ta_md": t.description_md,
+        # Kênh liên hệ tuyển sinh CHÍNH THỨC của trường, nguồn: cổng Bộ GD&ĐT.
+        # Frontend dựng nút liên hệ từ đây — chỉ hiện kênh nào thật sự có giá
+        # trị, không bao giờ render nút chết.
+        "lien_he": {
+            "email": t.email,
+            "dien_thoai": t.phone,
+            "dia_chi": t.address,
+            "zalo": t.zalo_oa,
+            "facebook": t.facebook,
+        },
         # ⭐ Frontend dùng giá trị này làm lastmod trong sitemap và hiển thị
         # "Cập nhật lúc..." — yếu tố E-E-A-T mà Google đánh giá cao.
         "cap_nhat_luc": t.updated_at.isoformat(),
@@ -80,6 +90,39 @@ async def danh_sach_truong(
 
     khoa = f"ds-truong:{tinh or 'all'}:{loai or 'all'}"
     return await lay_hoac_tinh(khoa, tinh_toan, ttl=86400)
+
+
+@router.get("/benchmark-years")
+async def cac_nam_co_du_lieu(db: AsyncSession = Depends(get_db)) -> dict:
+    """Các năm đã có dữ liệu điểm chuẩn, kèm số bản ghi mỗi năm.
+
+    Phục vụ trang hub /diem-chuan. Chỉ đếm bản ghi ĐÃ DUYỆT — hub không được
+    quảng cáo một năm mà thực tế chưa có gì hiển thị được.
+    """
+
+    async def tinh() -> dict:
+        stmt = (
+            chi_lay_da_duyet(
+                select(
+                    BenchmarkScore.year,
+                    func.count(BenchmarkScore.id).label("so_ban_ghi"),
+                    func.count(func.distinct(UniversityMajor.university_id)).label(
+                        "so_truong"
+                    ),
+                ).join(UniversityMajor)
+            )
+            .group_by(BenchmarkScore.year)
+            .order_by(BenchmarkScore.year.desc())
+        )
+        rows = (await db.execute(stmt)).all()
+        return {
+            "cac_nam": [
+                {"nam": r.year, "so_ban_ghi": r.so_ban_ghi, "so_truong": r.so_truong}
+                for r in rows
+            ]
+        }
+
+    return await lay_hoac_tinh("cac-nam-diem-chuan", tinh, ttl=3600)
 
 
 @router.get("/universities/{slug}/benchmarks")
