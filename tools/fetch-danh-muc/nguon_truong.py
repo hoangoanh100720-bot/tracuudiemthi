@@ -21,10 +21,9 @@ import logging
 import re
 import string
 
+from chuan_hoa import bo_chu_thich, khoa_doi_chieu, lam_sach_dia_diem, ten_hien_thi
 from selectolax.parser import HTMLParser
 from shared.http import gui_form, tai_trang
-
-from chuan_hoa import bo_chu_thich, khoa_doi_chieu, lam_sach_dia_diem, ten_hien_thi
 
 logger = logging.getLogger(__name__)
 
@@ -228,10 +227,13 @@ def _bang_thanh_luoi(bang) -> list[list[str]]:
         hang: list[str] = []
         cot = 0
 
+        # noqa B023: `i` và `hang` là biến vòng lặp bị bắt trong closure. An
+        # toàn vì `dat_o_treo` chỉ được gọi trong chính vòng lặp này, ngay sau
+        # khi định nghĩa — không có chuyện gọi trễ với giá trị cũ.
         def dat_o_treo() -> None:
             nonlocal cot
-            while cot in treo.get(i, {}):
-                hang.append(treo[i][cot])
+            while cot in treo.get(i, {}):  # noqa: B023
+                hang.append(treo[i][cot])  # noqa: B023
                 cot += 1
 
         dat_o_treo()

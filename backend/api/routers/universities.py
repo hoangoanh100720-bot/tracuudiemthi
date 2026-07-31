@@ -69,13 +69,50 @@ async def chi_tiet_truong(slug: str, db: AsyncSession = Depends(get_db)) -> dict
     return await lay_hoac_tinh(f"truong:{slug}", tinh, ttl=86400)
 
 
+def _dto_truong_gon(t: University) -> dict:
+    """DTO rút gọn — CHỈ những trường dùng để hiển thị một dòng/một thẻ.
+
+    ⚠️ VÌ SAO CẦN DTO RIÊNG THAY VÌ DÙNG LẠI `_dto_truong`
+
+    Trang hub /dai-hoc và /diem-chuan liệt kê ~450 trường cùng lúc. DTO đầy đủ
+    kèm `mo_ta_md` (mô tả trường, có thể vài KB mỗi bản ghi) và khối `lien_he` —
+    không thứ nào hiển thị trên thẻ danh sách.
+
+    Tác hại không dừng ở dung lượng API. Next.js nhúng dữ liệu server component
+    vào HTML HAI LẦN: một lần trong markup đã render, một lần nữa trong RSC
+    payload (`self.__next_f.push`) để client hydrate. Nên mỗi KB thừa ở đây bị
+    nhân đôi trên đường truyền, và trực tiếp kéo dài LCP — chỉ số Core Web Vitals
+    mà mục tiêu dự án đặt ra là < 2,5s.
+
+    Trường `tinh` và `cong_lap` được giữ vì bộ lọc phía client cần chúng để lọc
+    mà không phải gọi lại API.
+    """
+    return {
+        "ma": t.code,
+        "ten": t.name,
+        "ten_ngan": t.short_name,
+        "slug": t.slug,
+        "tinh": {"ten": t.province.name, "slug": t.province.slug},
+        "loai": t.type,
+        "cong_lap": t.is_public,
+    }
+
+
 @router.get("/universities")
 async def danh_sach_truong(
     tinh: str | None = Query(None, description="Slug tỉnh/thành"),
     loai: str | None = Query(None, description="dai-hoc | hoc-vien | cao-dang"),
+    gon: bool = Query(
+        False,
+        description="true ⇒ trả DTO rút gọn cho trang danh sách (bỏ mô tả, liên hệ)",
+    ),
     db: AsyncSession = Depends(get_db),
 ) -> dict:
-    """Danh sách trường, có lọc theo tỉnh và loại hình."""
+    """Danh sách trường, có lọc theo tỉnh và loại hình.
+
+    Dùng `gon=true` cho mọi trang chỉ liệt kê tên trường. Xem `_dto_truong_gon`
+    để hiểu vì sao khác biệt này quan trọng chứ không phải tối ưu vụn vặt.
+    """
 
     async def tinh_toan() -> dict:
         stmt = select(University).join(Province)
@@ -86,9 +123,13 @@ async def danh_sach_truong(
         stmt = stmt.order_by(University.name)
 
         ds = (await db.execute(stmt)).scalars().unique().all()
-        return {"items": [_dto_truong(t) for t in ds], "tong": len(ds)}
+        dto = _dto_truong_gon if gon else _dto_truong
+        return {"items": [dto(t) for t in ds], "tong": len(ds)}
 
-    khoa = f"ds-truong:{tinh or 'all'}:{loai or 'all'}"
+    # `gon` PHẢI nằm trong khoá cache. Thiếu nó, lượt gọi đầy đủ và lượt gọi rút
+    # gọn dùng chung một ô cache — trang chi tiết sẽ nhận về bản ghi thiếu
+    # `mo_ta_md` và mất mô tả trường mà không hề báo lỗi.
+    khoa = f"ds-truong:{tinh or 'all'}:{loai or 'all'}:{'gon' if gon else 'day-du'}"
     return await lay_hoac_tinh(khoa, tinh_toan, ttl=86400)
 
 

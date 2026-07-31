@@ -37,6 +37,7 @@ from django.db.models import Max, Min
 from apps.admissions.models import BenchmarkScore
 from apps.catalog.models import University
 
+
 def _tim_thu_muc_tools() -> Path:
     """Dò ngược lên tìm thư mục tools/ ở gốc repo.
 

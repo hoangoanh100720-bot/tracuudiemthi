@@ -20,7 +20,6 @@ from dataclasses import dataclass, field
 from decimal import Decimal, InvalidOperation
 
 from selectolax.parser import HTMLParser
-
 from shared.slugify_vi import chuan_hoa_ten
 
 logger = logging.getLogger(__name__)
@@ -150,9 +149,13 @@ def parse_table_standard(
         if len(o) < so_cot_can:
             continue
 
+        # noqa B023: ruff cảnh báo `o` là biến vòng lặp bị bắt trong closure.
+        # Ở đây an toàn vì `lay` được gọi hết ngay trong cùng vòng lặp, không
+        # lưu lại để gọi sau. Nếu về sau có ai đem `lay` ra ngoài vòng lặp thì
+        # cảnh báo này thành lỗi thật — giữ chú thích để biết mà xem lại.
         def lay(ten_cot: str) -> str:
             idx = cot.get(ten_cot)
-            return o[idx].text(strip=True) if idx is not None and idx < len(o) else ""
+            return o[idx].text(strip=True) if idx is not None and idx < len(o) else ""  # noqa: B023
 
         canh_bao: list[str] = []
 

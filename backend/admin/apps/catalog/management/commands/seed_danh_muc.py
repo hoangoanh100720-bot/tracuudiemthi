@@ -11,7 +11,7 @@ from django.core.management.base import BaseCommand
 from django.db import transaction
 
 from apps.catalog.models import AdmissionMethod, Province, ProvinceAlias, SubjectCombo
-from shared.constants import THANG_DIEM, PhuongThuc, TEN_PHUONG_THUC
+from shared.constants import TEN_PHUONG_THUC, THANG_DIEM
 from shared.slugify_vi import slugify_vi
 
 # =============================================================================

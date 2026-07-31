@@ -12,8 +12,9 @@ chính là thứ giữ chân người dùng — mất một lần là mất lâu
 from __future__ import annotations
 
 import logging
+from collections.abc import Iterable
 from dataclasses import asdict, dataclass, is_dataclass
-from typing import Any, Iterable
+from typing import Any
 
 import httpx
 

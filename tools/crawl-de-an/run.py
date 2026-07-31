@@ -20,12 +20,10 @@ import sys
 from pathlib import Path
 
 import yaml
-
+from ocr import boc_tach_de_an
 from shared.gemini_pool import GeminiPool, GeminiPoolExhausted, GeminiRequestFailed
 from shared.http import tai_file
 from shared.ingest_client import IngestError, gui_du_lieu
-
-from ocr import boc_tach_de_an
 
 logging.basicConfig(
     level=logging.INFO,

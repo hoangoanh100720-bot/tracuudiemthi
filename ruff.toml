@@ -1,0 +1,25 @@
+# Luật lint cho tools/ và mọi thư mục chưa có cấu hình riêng.
+#
+# VÌ SAO CÓ FILE NÀY
+# Ruff lấy cấu hình từ pyproject.toml gần nhất có mục [tool.ruff]. Các project
+# trong tools/ không khai mục đó, nên trước đây chúng lint bằng luật mặc định
+# của ruff — khác hẳn backend/. Kết quả là CI báo lỗi khác nhau tuỳ thư mục,
+# rất khó hiểu. File này đặt một bộ luật chung ở gốc repo.
+#
+# backend/pyproject.toml vẫn có cấu hình riêng và vẫn thắng cho file trong
+# backend/ — cố ý như vậy, vì backend cần bỏ qua B008 cho FastAPI.
+
+line-length = 95
+target-version = "py311"
+
+exclude = [
+    ".venv",
+    "**/migrations",   # Django sinh tự động, không sửa tay
+    "node_modules",
+]
+
+[lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = [
+    "E501",   # Độ dài dòng đã do formatter lo
+]

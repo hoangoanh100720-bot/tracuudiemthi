@@ -21,11 +21,9 @@ from datetime import datetime
 from pathlib import Path
 
 import yaml
-
+from parsers import PARSERS, BanGhiDiemChuan
 from shared.http import tai_trang
 from shared.ingest_client import IngestError, gui_du_lieu
-
-from parsers import PARSERS, BanGhiDiemChuan
 
 logging.basicConfig(
     level=logging.INFO,

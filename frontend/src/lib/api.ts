@@ -195,6 +195,28 @@ export async function layDiemChuanTruong(
   return { ...kq, truong: { ...kq.truong, lien_he: { ...LIEN_HE_RONG, ...kq.truong?.lien_he } } };
 }
 
+/**
+ * Bản rút gọn của `Truong` — đúng những gì một thẻ trong danh sách cần.
+ *
+ * Cố tình KHÔNG kế thừa `Truong` bằng Omit<>: nếu về sau ai đó thêm trường vào
+ * `Truong`, kiểu Omit sẽ tự động nhận thêm trường đó và TypeScript im lặng cho
+ * qua, dù backend `gon=true` không hề trả về. Khai báo tường minh khiến sự lệch
+ * giữa hai đầu lộ ra ngay lúc biên dịch.
+ */
+export interface TruongGon {
+  ma: string;
+  ten: string;
+  ten_ngan: string;
+  slug: string;
+  tinh: { ten: string; slug: string };
+  loai: string;
+  cong_lap: boolean;
+}
+
+/**
+ * Danh sách trường ĐẦY ĐỦ — chỉ dùng khi thật sự cần `mo_ta_md`/`lien_he`.
+ * Hầu như mọi trang danh sách nên dùng `layDanhSachTruongGon()` thay thế.
+ */
 export function layDanhSachTruong(params: { tinh?: string; loai?: string } = {}) {
   const qs = new URLSearchParams(
     Object.entries(params).filter(([, v]) => v) as [string, string][]
@@ -203,6 +225,28 @@ export function layDanhSachTruong(params: { tinh?: string; loai?: string } = {})
     `/universities${qs ? `?${qs}` : ""}`,
     { revalidate: 86400, tags: ["danh-sach-truong"] }
   );
+}
+
+/**
+ * Danh sách trường RÚT GỌN — dùng cho mọi trang chỉ liệt kê tên trường.
+ *
+ * ⚠️ Bỏ `mo_ta_md` cắt được phần lớn payload của trang hub. Xem chú thích
+ * `_dto_truong_gon` ở backend/api/routers/universities.py để hiểu vì sao mỗi KB
+ * thừa ở đây bị nhân đôi trong HTML mà Next gửi xuống.
+ */
+export function layDanhSachTruongGon(params: { tinh?: string; loai?: string } = {}) {
+  const qs = new URLSearchParams({
+    ...(Object.fromEntries(
+      Object.entries(params).filter(([, v]) => v)
+    ) as Record<string, string>),
+    gon: "true",
+  }).toString();
+  return goiApi<{ items: TruongGon[]; tong: number }>(`/universities?${qs}`, {
+    revalidate: 86400,
+    // Tag riêng: bản gọn và bản đầy đủ là hai ô cache khác nhau ở Next,
+    // đặt trùng tag sẽ khiến làm mới cái này mà cái kia vẫn cũ.
+    tags: ["danh-sach-truong-gon"],
+  });
 }
 
 export function layNganh(slug: string) {

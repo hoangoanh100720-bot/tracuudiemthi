@@ -29,6 +29,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# Chỉ cài trên server. Gunicorn KHÔNG chạy được trên Windows nên không đưa vào
+# dependencies chính — máy dev Windows sẽ cài lỗi.
+prod = [
+    "gunicorn>=23.0",         # WSGI server cho Django (admin + ingest)
+]
 dev = [
     "pytest>=8.3",
     "pytest-asyncio>=0.25",
@@ -54,6 +59,13 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 ignore = [
     "E501",   # Độ dài dòng đã do formatter lo
 ]
+
+[tool.ruff.lint.per-file-ignores]
+# B008 cấm gọi hàm trong giá trị mặc định của tham số. Với FastAPI thì
+# `Depends(...)` và `Query(...)` đặt ở đúng chỗ đó LÀ cách viết chuẩn của
+# framework — không phải lỗi. Đây là false positive đã biết.
+"api/routers/*.py" = ["B008"]
+"api/core/*.py" = ["B008"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"

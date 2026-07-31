@@ -7,7 +7,6 @@ Trả lời: cảnh báo trước, diff cạnh nhau, link nguồn để đối c
 đổi thì gập lại — không ai cần nhìn 800 dòng y hệt năm ngoái.
 """
 
-import json
 
 from django.contrib import admin, messages
 from django.db.models import QuerySet

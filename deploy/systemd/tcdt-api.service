@@ -1,0 +1,32 @@
+[Unit]
+# FastAPI — API đọc, phục vụ Next.js.
+#
+# ⚠️ Chỉ nghe 127.0.0.1. API này KHÔNG BAO GIỜ mở ra internet: ai gọi được nó
+# là rút được toàn bộ database điểm chuẩn. Nginx không có block nào trỏ tới đây.
+Description=Tra cuu diem thi - FastAPI (API doc)
+After=network.target postgresql.service redis-server.service
+Wants=postgresql.service redis-server.service
+
+[Service]
+Type=exec
+User=tcdt
+Group=tcdt
+WorkingDirectory=/srv/tracuudiemthi/backend
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/srv/tracuudiemthi/backend/.venv/bin/uvicorn api.main:app \
+    --host 127.0.0.1 \
+    --port 8001 \
+    --workers 2 \
+    --no-access-log
+Restart=always
+RestartSec=3
+
+# Giới hạn quyền — service này chỉ cần đọc code và ghi log
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/tracuudiemthi
+
+[Install]
+WantedBy=multi-user.target

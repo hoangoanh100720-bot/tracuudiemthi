@@ -18,7 +18,7 @@ from rest_framework.request import Request
 from rest_framework.response import Response
 
 from apps.admissions.models import BenchmarkScore
-from apps.catalog.models import AdmissionMethod, SubjectCombo, University, UniversityMajor
+from apps.catalog.models import UniversityMajor
 from apps.ingest.models import IngestJob, IngestRecord
 from shared.constants import NAM_MAX, NAM_MIN, NGUONG_CANH_BAO_NHAY_DIEM
 
@@ -155,14 +155,12 @@ def _xu_ly_diem_chuan(records: list[dict], source: str, dry_run: bool) -> dict:
 
         cb = _kiem_tra_diem_chuan(rec, cu)
 
+        # Chỉ đếm ở đây. Giá trị hanh_dong thật được tính lại lúc tạo
+        # IngestRecord bên dưới, từ cùng bộ điều kiện này.
         if cu is None:
-            hanh_dong = IngestRecord.HanhDong.THEM_MOI
             so_moi += 1
         elif str(cu.score) != str(rec.get("diem")):
-            hanh_dong = IngestRecord.HanhDong.CAP_NHAT
             so_doi += 1
-        else:
-            hanh_dong = IngestRecord.HanhDong.KHONG_DOI
 
         da_chuan_bi.append((rec, cu, cb))
         canh_bao_lo.extend(cb)

@@ -7,10 +7,9 @@ Django phục vụ HAI thứ, không phục vụ trang cho người dùng cuối
 Trang cho người dùng do Next.js render, lấy dữ liệu qua FastAPI.
 """
 
+from apps.ingest.views import nhan_du_lieu
 from django.contrib import admin
 from django.urls import path
-
-from apps.ingest.views import nhan_du_lieu
 
 admin.site.site_header = "Tra cứu điểm thi — Quản trị dữ liệu"
 admin.site.site_title = "Quản trị dữ liệu"

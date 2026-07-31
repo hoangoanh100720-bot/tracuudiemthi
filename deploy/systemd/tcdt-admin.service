@@ -1,0 +1,32 @@
+[Unit]
+# Django — CMS nhập liệu (/admin) và Ingest API (/api/ingest/).
+#
+# Đây là service DUY NHẤT được ghi vào database. FastAPI chỉ đọc.
+Description=Tra cuu diem thi - Django (CMS + Ingest)
+After=network.target postgresql.service redis-server.service
+Wants=postgresql.service redis-server.service
+
+[Service]
+Type=exec
+User=tcdt
+Group=tcdt
+WorkingDirectory=/srv/tracuudiemthi/backend/admin
+Environment=PYTHONUNBUFFERED=1
+Environment=DJANGO_SETTINGS_MODULE=config.settings
+ExecStart=/srv/tracuudiemthi/backend/.venv/bin/gunicorn config.wsgi:application \
+    --bind 127.0.0.1:8000 \
+    --workers 3 \
+    --timeout 120 \
+    --access-logfile - \
+    --error-logfile -
+Restart=always
+RestartSec=3
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/tracuudiemthi
+
+[Install]
+WantedBy=multi-user.target

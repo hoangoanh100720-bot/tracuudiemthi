@@ -1,0 +1,29 @@
+[Unit]
+# Next.js — website cho người dùng cuối.
+#
+# Phụ thuộc tcdt-api: mọi trang đều lấy dữ liệu từ FastAPI khi render. API chết
+# thì trang trả lỗi, nên khai báo thứ tự khởi động rõ ràng.
+Description=Tra cuu diem thi - Next.js (website)
+After=network.target tcdt-api.service
+Wants=tcdt-api.service
+
+[Service]
+Type=exec
+User=tcdt
+Group=tcdt
+WorkingDirectory=/srv/tracuudiemthi/frontend
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+ExecStart=/usr/bin/npm run start
+Restart=always
+RestartSec=3
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/tracuudiemthi
+
+[Install]
+WantedBy=multi-user.target
