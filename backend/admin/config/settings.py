@@ -40,6 +40,10 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    # Phục vụ file tĩnh của trang admin. Phải nằm ngay sau SecurityMiddleware.
+    # Trên server, Django chỉ nghe 127.0.0.1 và không có Nginx đứng trước, nên
+    # nếu thiếu dòng này thì admin hiện ra không có CSS khi DEBUG=false.
+    "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -89,6 +93,16 @@ USE_TZ = True
 
 STATIC_URL = "static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
+
+# Nén file tĩnh sẵn lúc collectstatic. Dùng bản KHÔNG có manifest: bản manifest
+# sẽ làm sập trang nếu một file CSS tham chiếu tới asset không tồn tại — rủi ro
+# không đáng đánh đổi cho một trang quản trị nội bộ.
+STORAGES = {
+    "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedStaticFilesStorage",
+    },
+}
 
 REST_FRAMEWORK = {
     "DEFAULT_AUTHENTICATION_CLASSES": [],

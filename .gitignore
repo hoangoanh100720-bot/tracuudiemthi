@@ -17,6 +17,10 @@ venv/
 htmlcov/
 .coverage
 
+# Sinh ra bởi `manage.py collectstatic` — gom file tĩnh từ Django và các thư
+# viện lại một chỗ. Luôn sinh lại được lúc deploy, không commit.
+backend/admin/staticfiles/
+
 # ===== Node / Next.js =====
 node_modules/
 .next/
