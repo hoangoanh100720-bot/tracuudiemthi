@@ -32,6 +32,17 @@ if [[ $EUID -ne 0 ]]; then
     exit 1
 fi
 
+# Chỉ tên miền gốc (2 nhãn: oanh.online) mới cần bản ghi www. Tên miền con
+# (diemthi.oanh.online) thì "www.diemthi.oanh.online" vô nghĩa — và tệ hơn,
+# certbot sẽ fail vì không xác thực được tên không có trong DNS.
+if [[ "$(tr -cd '.' <<< "$DOMAIN" | wc -c)" -eq 1 ]]; then
+    WWW="www.$DOMAIN"
+    CERTBOT_WWW="-d www.$DOMAIN"
+else
+    WWW=""
+    CERTBOT_WWW=""
+fi
+
 buoc() { echo ""; echo "═══ $* ═══"; }
 
 # -----------------------------------------------------------------------------
@@ -189,7 +200,8 @@ systemctl restart tcdt-web
 # -----------------------------------------------------------------------------
 buoc "9/9  Nginx"
 # -----------------------------------------------------------------------------
-sed "s/__DOMAIN__/$DOMAIN/g" "$APP_DIR/deploy/nginx/tracuudiemthi.conf" \
+sed -e "s/__DOMAIN__/$DOMAIN/g" -e "s/__WWW__/$WWW/g" \
+    "$APP_DIR/deploy/nginx/tracuudiemthi.conf" \
     > /etc/nginx/sites-available/tracuudiemthi
 ln -sf /etc/nginx/sites-available/tracuudiemthi /etc/nginx/sites-enabled/tracuudiemthi
 rm -f /etc/nginx/sites-enabled/default
@@ -211,7 +223,7 @@ echo ""
 echo " CÒN 3 VIỆC PHẢI LÀM BẰNG TAY:"
 echo ""
 echo " 1. Bật HTTPS (chỉ chạy được sau khi tên miền đã trỏ về VPS):"
-echo "      sudo certbot --nginx -d $DOMAIN -d www.$DOMAIN -d admin.$DOMAIN"
+echo "      sudo certbot --nginx -d $DOMAIN $CERTBOT_WWW -d admin.$DOMAIN"
 echo ""
 echo " 2. Tạo tài khoản quản trị:"
 echo "      cd $APP_DIR/backend/admin"
